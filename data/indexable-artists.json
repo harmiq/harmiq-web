@@ -244,9 +244,10 @@
   },
   {
    "slug": "ashnikko",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 15,
@@ -706,9 +707,10 @@
   },
   {
    "slug": "elio-roca",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 3,
@@ -771,9 +773,10 @@
   },
   {
    "slug": "esteman",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 9,
@@ -871,9 +874,10 @@
   },
   {
    "slug": "g-ksel",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 2,
@@ -1300,10 +1304,11 @@
   },
   {
    "slug": "lisa-stansfield",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 48,
@@ -1840,10 +1845,11 @@
   },
   {
    "slug": "raulin-rosendo",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 25,
@@ -1881,9 +1887,10 @@
   },
   {
    "slug": "ruel",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 17,
@@ -1914,9 +1921,10 @@
   },
   {
    "slug": "sam-fender",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 13,
@@ -2076,10 +2084,11 @@
   },
   {
    "slug": "the-kid-laroi",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 39,
@@ -2263,9 +2272,10 @@
   },
   {
    "slug": "zoe-wees",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
