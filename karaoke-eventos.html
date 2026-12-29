@@ -263,7 +263,7 @@ function renderKaraokeVideos() {
         return `
         <div class="card" style="padding:0; overflow:hidden; background:var(--card); border:1px solid rgba(255,255,255,0.08)">
             <div style="position:relative; aspect-ratio:16/9; background:#111; cursor:pointer"
-                 onclick="(function(el){el.style.position='relative';el.innerHTML='<iframe src=\'${embedSrc}\' frameborder=\'0\' allow=\'autoplay;encrypted-media;fullscreen\' allowfullscreen style=\'position:absolute;top:0;left:0;width:100%;height:100%;border:none\'></iframe>'})(this)">
+                 onclick="(function(el){el.style.position='relative';el.innerHTML='<iframe src=\'${embedSrc}\' title=\'Karaoke (YouTube)\' frameborder=\'0\' allow=\'autoplay;encrypted-media;fullscreen\' allowfullscreen style=\'position:absolute;top:0;left:0;width:100%;height:100%;border:none\'></iframe>'})(this)">
                 <img src="https://img.youtube.com/vi/${thumbId}/mqdefault.jpg"
                     class="karaoke-thumbnail" style="width:100%; height:100%; object-fit:cover; opacity:0.85; position:absolute; inset:0"
                     alt="${v.name}"

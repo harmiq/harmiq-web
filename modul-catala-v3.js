@@ -269,3 +269,6 @@ if (document.readyState === "loading") {
 } else {
   mcInit();
 }
+
+/* app.js (SPA) espera window.initModulCatala al navegar a /modul-catala */
+window.initModulCatala = mcInit;
