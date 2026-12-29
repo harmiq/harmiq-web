@@ -49,3 +49,22 @@ Arreglo: miniaturas con `data-embed-src` y `addEventListener` (clic y Enter/Espa
 `role="button"`), creando el iframe de `youtube-nocookie` por DOM solo tras el clic.
 Se mantiene el click-to-load, funciona con las cookies rechazadas y el enlace
 externo «Ver en YouTube» queda intacto.
+
+## Auditoría de IDs de las tarjetas de karaoke (verificación interactiva)
+
+Tras el PR #26 el reproductor ya cargaba, pero la tarjeta «Flowers» reproducía
+«Happy» de Pharrell Williams. Auditoría de las 6 tarjetas contra el título real
+de cada ID vía oEmbed de YouTube (2026-12-29):
+
+| Tarjeta | ID anterior → vídeo real | Arreglo |
+|---|---|---|
+| Karaoke: Flowers | `ZbZSe6N_BXs` → Pharrell Williams – Happy (Official Video) | `G7KNmW9a75Y` Miley Cyrus – Flowers (Official Video); tarjeta renombrada «Flowers (vídeo oficial)» porque el karaoke al piano localizado (`V1j6BqlAwKA`) no permite embed (oEmbed 401) |
+| Karaoke en Català | `5oTfrFin0WQ` → Buhos – Actitud (Karaoke en català) ✓ | Sin cambio de ID; descripción precisa la canción |
+| Karaoke: Shallow | `bo_efYhYU2A` → vídeo oficial, no karaoke | `smu-0V7E7wI` Shallow – Lady Gaga, Bradley Cooper (Karaoke) |
+| Karaoke: Someone Like You | `lp-EO5I60KA` → Ed Sheeran – Thinking Out Loud | `8RygjKl4oDk` Adele – Someone Like You Karaoke feat. YOU (letra, sin voz) |
+| Karaoke: Bohemian Rhapsody | `RBumgq5yVrA` → Passenger – Let Her Go | `tetgyyPOO8s` Bohemian Rhapsody by Queen (Karaoke Version) |
+| Éxitos de Oro | playlist `PLOwMvBWGjS52zQ_6rSH0sGupma2-Txj0f` → «Karaokes Rosalía»; miniatura `yOAgv7vU-6Q` borrada (404) | Tarjeta renombrada «Karaokes de Rosalía»; miniatura `aAqlY_ds514` Malamente – Rosalía – Karaoke con coros (primer vídeo de la lista según oEmbed) |
+
+Miniatura y enlace externo «Ver en YouTube» se derivan del mismo ID/lista, así
+que quedan corregidos con el cambio de ID. Todos los IDs nuevos responden en
+oEmbed (embebibles).
