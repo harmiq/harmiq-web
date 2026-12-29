@@ -67,3 +67,17 @@ test('lote 1 sigue siendo derivadas/sin resolver fuera de lista blanca', () => {
   assert.equal(lote1('derived', 'derivada-en-lista-blanca'), false);
   assert.equal(lote1('directory', 'directorio-sin-demanda'), false);
 });
+
+test('lote 3: solo directorio con fila en Rendimiento y fuera de lista blanca', () => {
+  const ctx = {
+    keep: new Set(['beyonce', 'directorio-con-clics']),
+    performance: new Set(['directorio-con-impresiones', 'directorio-con-clics', 'derivada-con-demanda']),
+  };
+  const lote3 = (cls, slug) => isBatchTarget('directory-performance', cls, slug, ctx);
+  assert.equal(lote3('directory', 'directorio-con-impresiones'), true);
+  assert.equal(lote3('directory', 'directorio-sin-demanda'), false);
+  assert.equal(lote3('directory', 'directorio-con-clics'), false);
+  assert.equal(lote3('editorial-L2', 'beyonce'), false);
+  assert.equal(lote3('derived', 'derivada-con-demanda'), false);
+  assert.equal(lote3('unresolved', 'sin-resolver'), false);
+});
