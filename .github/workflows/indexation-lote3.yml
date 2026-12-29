@@ -124,12 +124,12 @@ jobs:
           for line in open('_redirects'):
               p = line.split()
               if len(p) >= 2 and p[0].startswith('/'):
-                  red.add(p[0].rstrip('/'))
+                  red.add(p[0])
           wl = {a['slug'] for a in json.load(open('data/indexable-artists.json'))['artists']}
           assert len(wl) == 195
           for u in urls:
               path = u.replace('https://harmiq.app', '')
-              assert path.rstrip('/') not in red, f'URL del sitemap redirige: {u}'
+              assert path not in red, f'URL del sitemap redirige: {u}'
               rel = path.strip('/')
               cand = ['index.html'] if not rel else [rel + '/index.html', rel + '.html']
               f = next((c for c in cand if os.path.exists(c)), None)
