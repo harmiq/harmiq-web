@@ -3,7 +3,7 @@
  "criterion": "Editorial nivel 1/2, o demanda en Search Console >=20 impresiones o >=1 clic.",
  "source": "Google Search Console, informe Rendimiento sin filtrar exportado el 2026-12-29; datos reales 2026-03-19 a 2026-12-27 (15.331 impresiones / 269 clics en todo el sitio). Sin datos personales: solo slugs y métricas agregadas por URL.",
  "generated": "2026-12-29",
- "count": 195,
+ "count": 205,
  "artists": [
   {
    "slug": "abel-pintos",
@@ -163,6 +163,17 @@
    }
   },
   {
+   "slug": "amy-winehouse",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
+   }
+  },
+  {
    "slug": "ana-gabriel",
    "class": "directory",
    "reasons": [
@@ -183,6 +194,17 @@
    "search_console": {
     "impressions": 20,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "annie-lennox",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
@@ -275,6 +297,17 @@
    "search_console": {
     "impressions": 4,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "barry-white",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
@@ -412,6 +445,17 @@
    "search_console": {
     "impressions": 2,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "cher",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
@@ -938,6 +982,17 @@
    }
   },
   {
+   "slug": "isaac-hayes",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
+   }
+  },
+  {
    "slug": "j-alvarez-sak-luke-dj-valdi",
    "class": "derived",
    "reasons": [
@@ -1038,6 +1093,17 @@
    }
   },
   {
+   "slug": "johnny-cash",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
+   }
+  },
+  {
    "slug": "johnny-osbourne",
    "class": "directory",
    "reasons": [
@@ -1046,6 +1112,17 @@
    "search_console": {
     "impressions": 1,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "josh-turner",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
@@ -1197,6 +1274,17 @@
    "search_console": {
     "impressions": 5,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "leonard-cohen",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
@@ -1587,6 +1675,17 @@
    "search_console": {
     "impressions": 1,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "nina-simone",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
@@ -2007,6 +2106,17 @@
    "search_console": {
     "impressions": 10,
     "clicks": 1
+   }
+  },
+  {
+   "slug": "toni-braxton",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
+    "clicks": 0
    }
   },
   {
