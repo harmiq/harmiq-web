@@ -3,7 +3,7 @@
  "criterion": "Editorial nivel 1/2, o demanda en Search Console >=20 impresiones o >=1 clic.",
  "source": "Google Search Console, informe Rendimiento sin filtrar exportado el 2026-12-29; datos reales 2026-03-19 a 2026-12-27 (15.331 impresiones / 269 clics en todo el sitio). Sin datos personales: solo slugs y métricas agregadas por URL.",
  "generated": "2026-12-29",
- "count": 205,
+ "count": 201,
  "artists": [
   {
    "slug": "abel-pintos",
@@ -144,7 +144,7 @@
   },
   {
    "slug": "amaral",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -296,7 +296,7 @@
   },
   {
    "slug": "bandalos-chinos",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -380,7 +380,7 @@
   },
   {
    "slug": "buffalo-springfield",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -391,7 +391,7 @@
   },
   {
    "slug": "caifanes",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -466,7 +466,7 @@
   },
   {
    "slug": "chuy-lizarraga-y-su-banda-tierra-sinaloe",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones"
    ],
@@ -477,7 +477,7 @@
   },
   {
    "slug": "coldplay",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones"
    ],
@@ -499,7 +499,7 @@
   },
   {
    "slug": "crystal-castles",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -795,7 +795,7 @@
   },
   {
    "slug": "estopa",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
     "search-console>=1-clic"
@@ -1011,17 +1011,6 @@
    }
   },
   {
-   "slug": "j-alvarez-sak-luke-dj-valdi",
-   "class": "derived",
-   "reasons": [
-    "search-console>=1-clic"
-   ],
-   "search_console": {
-    "impressions": 1,
-    "clicks": 1
-   }
-  },
-  {
    "slug": "j-hope",
    "class": "editorial-L2",
    "reasons": [
@@ -1101,17 +1090,6 @@
    }
   },
   {
-   "slug": "joey-montana-sebastian-yatra",
-   "class": "derived",
-   "reasons": [
-    "search-console>=20-impresiones"
-   ],
-   "search_console": {
-    "impressions": 21,
-    "clicks": 0
-   }
-  },
-  {
    "slug": "johnny-cash",
    "class": "editorial-L2",
    "reasons": [
@@ -1157,7 +1135,7 @@
   },
   {
    "slug": "juan-luis-guerra-440",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -1254,7 +1232,7 @@
   },
   {
    "slug": "latin-mafia",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -1405,7 +1383,7 @@
   },
   {
    "slug": "maldita-nerea",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -1659,7 +1637,7 @@
   },
   {
    "slug": "natos-y-waor",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
     "search-console>=1-clic"
@@ -1762,17 +1740,6 @@
    }
   },
   {
-   "slug": "pablo-albor-n",
-   "class": "derived",
-   "reasons": [
-    "search-console>=1-clic"
-   ],
-   "search_console": {
-    "impressions": 12,
-    "clicks": 1
-   }
-  },
-  {
    "slug": "pablo-alboran",
    "class": "editorial-L2",
    "reasons": [
@@ -1857,7 +1824,7 @@
   },
   {
    "slug": "rata-blanca",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -1922,7 +1889,7 @@
   },
   {
    "slug": "sabaton",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones"
    ],
@@ -1978,17 +1945,6 @@
    }
   },
   {
-   "slug": "sebastian-yatra-myke-towers",
-   "class": "derived",
-   "reasons": [
-    "search-console>=1-clic"
-   ],
-   "search_console": {
-    "impressions": 3,
-    "clicks": 1
-   }
-  },
-  {
    "slug": "sergio-vega-el-shaka",
    "class": "editorial-L2",
    "reasons": [
@@ -2035,7 +1991,7 @@
   },
   {
    "slug": "slaughter-to-prevail",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -2069,7 +2025,7 @@
   },
   {
    "slug": "suicide-commando",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -2099,7 +2055,7 @@
   },
   {
    "slug": "the-cheetah-girls",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -2123,7 +2079,7 @@
   },
   {
    "slug": "the-neighbourhood",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -2204,7 +2160,7 @@
   },
   {
    "slug": "vetusta-morla",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=1-clic"
    ],
@@ -2290,7 +2246,7 @@
   },
   {
    "slug": "zez-di-camargo-luciano",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
     "search-console>=1-clic"
