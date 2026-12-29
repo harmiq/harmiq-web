@@ -258,7 +258,7 @@
             <div style="background:#130F2A; border:1px solid rgba(206,17,38,0.3); border-radius: 24px; overflow:hidden; display:flex; flex-direction:column; transition:0.3s; box-shadow:0 10px 30px rgba(0,0,0,0.5)">
                 <div style="background:linear-gradient(135deg, var(--p), #990000); color:white; font-family:'Outfit'; font-size:1.4rem; padding: 1.5rem; text-align:center; font-weight:800; letter-spacing:1px">Cultura Pop & Rock Català</div>
                 <div style="padding:1.5rem; color:var(--t); flex-grow:1; font-size:0.95rem">
-                    <iframe width="100%" height="220" src="https://www.youtube.com/embed/fU2rCxc3S4w" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius:12px; margin-bottom:1.5rem; box-shadow:0 5px 15px rgba(0,0,0,0.5)"></iframe>
+                    <div style="position:relative;aspect-ratio:16/9;background:#111;border-radius:12px;margin-bottom:1.5rem;overflow:hidden;cursor:pointer" onclick="(function(el){el.innerHTML='<iframe width=\'100%\' height=\'100%\' src=\'https://www.youtube-nocookie.com/embed/fU2rCxc3S4w?autoplay=1&rel=0\' title=\'Karaoke en català (YouTube)\' frameborder=\'0\' allow=\'autoplay; encrypted-media; fullscreen\' allowfullscreen style=\'position:absolute;inset:0;border:none\'></iframe>'})(this)" role="button" aria-label="Reproducir vídeo de karaoke en YouTube"><img src="https://img.youtube.com/vi/fU2rCxc3S4w/hqdefault.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;opacity:.85;position:absolute;inset:0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:52px;height:52px;background:rgba(255,0,0,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px">▶</div></div></div>
                     <p style="text-align:center; font-size:0.9rem; color:var(--m); line-height:1.5">Canta aquest i altres grans clàssics vius: des del rock català dels 90 fins a l'indie de Manel i Txarango.</p>
                 </div>
                 <a href="https://www.youtube.com/@KaraokeEnCatala" target="_blank" style="padding: 1.2rem; text-align:center; display:block; background:rgba(206,17,38,0.15); color:#FF6B6B; font-weight:900; transition:0.2s" onmouseover="this.style.background='rgba(206,17,38,0.3)'" onmouseout="this.style.background='rgba(206,17,38,0.15)'">Visitar Canal Complet ▶</a>
@@ -268,7 +268,7 @@
             <div style="background:#130F2A; border:1px solid rgba(252,221,9,0.3); border-radius: 24px; overflow:hidden; display:flex; flex-direction:column; transition:0.3s; box-shadow:0 10px 30px rgba(0,0,0,0.5)">
                 <div style="background:var(--a); color:black; font-family:'Outfit'; font-size:1.4rem; padding: 1.5rem; text-align:center; font-weight:800; letter-spacing:1px">Nova Onada i Variats</div>
                 <div style="padding:1.5rem; color:var(--t); flex-grow:1; font-size:0.95rem">
-                    <iframe width="100%" height="220" src="https://www.youtube.com/embed/Su3yWQYzfEE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius:12px; margin-bottom:1.5rem; box-shadow:0 5px 15px rgba(0,0,0,0.5)"></iframe>
+                    <div style="position:relative;aspect-ratio:16/9;background:#111;border-radius:12px;margin-bottom:1.5rem;overflow:hidden;cursor:pointer" onclick="(function(el){el.innerHTML='<iframe width=\'100%\' height=\'100%\' src=\'https://www.youtube-nocookie.com/embed/Su3yWQYzfEE?autoplay=1&rel=0\' title=\'Karaoke en català (YouTube)\' frameborder=\'0\' allow=\'autoplay; encrypted-media; fullscreen\' allowfullscreen style=\'position:absolute;inset:0;border:none\'></iframe>'})(this)" role="button" aria-label="Reproducir vídeo de karaoke en YouTube"><img src="https://img.youtube.com/vi/Su3yWQYzfEE/hqdefault.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;opacity:.85;position:absolute;inset:0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:52px;height:52px;background:rgba(255,0,0,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px">▶</div></div></div>
                     <p style="text-align:center; font-size:0.9rem; color:var(--m); line-height:1.5">El millor karaoke de les cançons més modernes i virals que estan trencant Spotify. Canta hits de The Tyets, Oques Grasses...</p>
                 </div>
                 <a href="https://www.youtube.com/@karaokeagirona1060" target="_blank" style="padding: 1.2rem; text-align:center; display:block; background:rgba(252,221,9,0.15); color:var(--a); font-weight:900; transition:0.2s" onmouseover="this.style.background='rgba(252,221,9,0.3)'" onmouseout="this.style.background='rgba(252,221,9,0.15)'">Visitar Canal Complet ▶</a>
@@ -359,19 +359,7 @@
     ☕ Suporta'ns!
 </a>
 
-<!-- Cookie Consent -->
-<div id="cookie-bar" style="position:fixed;bottom:0;left:0;right:0;background:rgba(10,8,24,.97);border-top:1px solid rgba(255,255,255,.08);padding:1rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;z-index:9998;transform:translateY(100%);transition:transform .4s ease">
-    <p style="font-size:.82rem;color:#9CA3AF;max-width:700px;line-height:1.5">🍪 Fem servir galetes tècniques essencials. No venen les teves dades. <a href="/politica-privacidad" style="color:#FF4FA3">Privadesa & Galetes</a>.</p>
-    <div style="display:flex;gap:.6rem">
-        <button style="background:#CE1126;color:#fff;border:none;padding:.5rem 1.2rem;border-radius:20px;font-weight:800;cursor:pointer;font-family:'Outfit'" onclick="acceptC()">Acceptar</button>
-        <button style="background:rgba(255,255,255,.05);color:#9CA3AF;border:1px solid rgba(255,255,255,.1);padding:.5rem 1.2rem;border-radius:20px;font-weight:700;cursor:pointer;font-family:'Outfit'" onclick="rejectC()">Essencials</button>
-    </div>
-</div>
-<script>
-    (function(){ if(!localStorage.getItem('harmiq_cookie_consent')){ setTimeout(function(){ var b=document.getElementById('cookie-bar'); if(b) b.style.transform='translateY(0)'; }, 1800); } })();
-    function acceptC(){ localStorage.setItem('harmiq_cookie_consent','all'); document.getElementById('cookie-bar').style.transform='translateY(100%)'; }
-    function rejectC(){ localStorage.setItem('harmiq_cookie_consent','essential'); document.getElementById('cookie-bar').style.transform='translateY(100%)'; }
-</script>
+<!-- Consentimiento: banner único de /assets/js/consent.js -->
 
 <script src="config.js"></script>
 <script src="modul-catala-v3.js"></script>
