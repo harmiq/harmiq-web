@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<link rel="stylesheet" href="/assets/css/consent.css">
+<script src="/assets/js/consent.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Cookies y almacenamiento local | Harmiq</title>
 <meta name="description" content="Qué cookies y almacenamiento local usa Harmiq, qué terceros pueden intervenir y cómo controlarlos.">
@@ -19,11 +21,13 @@
 
 <p>Harmiq usa almacenamiento local del navegador y puede cargar servicios de terceros. Aquí tienes el detalle y cómo controlarlo.</p>
 <h2>Almacenamiento propio</h2>
-<ul><li><strong>harmiq_lang</strong>: idioma preferido, en localStorage.</li><li><strong>harmiq_consent</strong>: registro de que se cerró el aviso informativo, en localStorage.</li><li><strong>_hm_fb</strong>: feedback local sobre resultados, si el usuario lo envía desde la interfaz.</li><li><strong>harmiq_result</strong>: resultado temporal del análisis en sessionStorage para restaurarlo al navegar.</li></ul>
-<h2>Terceros que pueden usar cookies o identificadores</h2>
-<ul><li>Google Analytics, para medición de uso.</li><li>Google AdSense, para servir y medir anuncios.</li><li>Disqus, solo si se carga un hilo de comentarios en alguna página.</li><li>Proveedores enlazados o incrustados, como YouTube, Spotify, Ko-fi, Amazon, Udemy o LALAL.AI, según la página visitada.</li></ul>
+<ul><li><strong>harmiq_lang</strong>: idioma preferido, en localStorage.</li><li><strong>harmiq_consent_v2</strong>: tu elección de consentimiento (analítica/publicidad, versión y fecha), en localStorage durante un año.</li><li><strong>_hm_fb</strong>: feedback local sobre resultados, si el usuario lo envía desde la interfaz.</li><li><strong>harmiq_result</strong>: resultado temporal del análisis en sessionStorage para restaurarlo al navegar.</li></ul>
+<h2>Qué se carga solo con tu permiso</h2>
+<ul><li><strong>Analítica:</strong> Google Analytics solo se carga si aceptas esa categoría en el aviso. Sin tu permiso no se inyecta su script.</li><li><strong>Publicidad y personalización:</strong> Google AdSense está desactivado mientras el sitio no esté aprobado y no se active una plataforma de consentimiento certificada para Europa; aceptar esta categoría guarda tu preferencia, pero no activa anuncios.</li><li><strong>Disqus:</strong> los comentarios solo se cargan si pulsas para cargarlos.</li><li><strong>YouTube/Spotify incrustados:</strong> se cargan solo si pulsas para cargar el contenido externo.</li><li><strong>País aproximado por IP:</strong> los servicios ipapi.co/ip-api.com solo se consultan si aceptas analítica.</li></ul>
+<h2>Otros terceros</h2>
+<p>Las fuentes de Google Fonts se cargan para mostrar la web. Los enlaces a Ko-fi, Amazon, Udemy, LALAL.AI y otros proveedores solo les envían datos si haces clic; entonces aplican sus políticas y pueden registrar el clic o la compra para atribuir comisión de afiliación. El backend de Hugging Face solo recibe audio cuando usas el analizador.</p>
 <h2>Control</h2>
-<p>Puedes borrar cookies y almacenamiento local desde tu navegador y bloquear cookies de terceros. Para anuncios personalizados de Google, revisa <a href="https://adssettings.google.com" rel="noopener">la configuración de anuncios de Google</a>. Si visitas Harmiq desde Europa, podrás gestionar tus preferencias de publicidad desde el aviso de consentimiento cuando esté disponible.</p>
+<p>Puedes aceptar, rechazar o configurar por categorías en el aviso, y cambiar o retirar tu elección en cualquier momento desde «Preferencias de cookies» en el pie de página. Rechazar no limita el uso de Harmiq. También puedes borrar cookies y almacenamiento local desde tu navegador. Para anuncios personalizados de Google, revisa <a href="https://adssettings.google.com" rel="noopener">la configuración de anuncios de Google</a>.</p>
 
 </main>
 <footer><ul class="footer-links"><li><a href="/">Inicio</a></li><li><a href="/sobre/">Sobre Harmiq</a></li><li><a href="/metodologia/">Metodología</a></li><li><a href="/artistas/">Artistas</a></li><li><a href="/tipos-de-voz/">Tipos de voz</a></li><li><a href="/contacto/">Contacto y correcciones</a></li><li><a href="/politica-privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/terminos/">Términos</a></li></ul><p style="color:var(--m);font-size:.85rem;max-width:900px;margin:0 auto 1rem">Algunos enlaces de recursos y equipamiento son de afiliación: si compras a través de ellos, Harmiq puede recibir una comisión sin coste adicional para ti. Las clasificaciones vocales son orientativas y no sustituyen una evaluación profesional.</p><p style="color:var(--m);font-size:.8rem">© 2026 Harmiq · Equipo editorial de Harmiq · Revisado el 29 de diciembre de 2026</p></footer>
