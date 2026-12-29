@@ -129,6 +129,7 @@
     };
     function vtColor(v){ return VT_COLOR[v] || '#7C4DFF'; }
     function escHtml(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function formatCount(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.'); }
 
     function buildCard(a){
         var c = vtColor(a.v);
@@ -154,7 +155,7 @@
         .then(function(r){ return r.json(); })
         .then(function(data){
             ALL = data;
-            document.getElementById('statArtists').textContent = ALL.length.toLocaleString('es');
+            document.getElementById('statArtists').textContent = formatCount(ALL.length);
             applyFilters();
         })
         .catch(function(){ document.getElementById('resultCount').textContent = 'Error cargando artistas'; });
@@ -186,7 +187,7 @@
         grid.insertAdjacentHTML('beforeend', html);
         page++;
         var shown = Math.min(page * PAGE_SIZE, filtered.length);
-        document.getElementById('resultCount').textContent = 'Mostrando ' + shown.toLocaleString('es') + ' de ' + filtered.length.toLocaleString('es') + ' artistas';
+        document.getElementById('resultCount').textContent = 'Mostrando ' + formatCount(shown) + ' de ' + formatCount(filtered.length) + ' artistas';
         document.getElementById('loadMoreWrap').style.display = shown < filtered.length ? 'block' : 'none';
         initLazyImgs();
     }
