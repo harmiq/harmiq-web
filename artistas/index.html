@@ -45,7 +45,7 @@
         .artist-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2rem;}
         .artist-card{background:var(--card);border-radius:2rem;overflow:hidden;border:1px solid rgba(255,255,255,0.05);transition:0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);text-decoration:none;color:white;display:block;position:relative;}
         .artist-card:hover{transform:translateY(-15px);border-color:var(--p);box-shadow:0 30px 60px rgba(0,0,0,0.4);}
-        .card-img-wrap{padding-top:110%; position:relative; overflow:hidden; background:#000;}
+        .card-img-wrap{padding-top:110%; position:relative; overflow:hidden; background:linear-gradient(160deg,#3b2a7a,#171233);}
         .artist-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:0.5s;}
         .artist-card:hover .artist-img{transform:scale(1.1);}
         .card-badge{position:absolute; top:1.2rem; right:1.2rem; background:rgba(0,0,0,0.6); backdrop-filter:blur(10px); padding:0.4rem 1rem; border-radius:100px; font-size:0.7rem; font-weight:800; border:1px solid rgba(255,255,255,0.1); z-index:2;}
@@ -71,7 +71,7 @@
         <p class="subtitle">Explora artistas y cantantes por tipo de voz. Las clasificaciones son orientativas y sirven como referencia para descubrir diferentes perfiles vocales.</p>
 
         <div class="stats-bar">
-            <div class="stat-item"><span class="stat-num" id="statArtists">9.186</span><span class="stat-label">Registros del directorio</span></div>
+            <div class="stat-item"><span class="stat-num" id="statArtists">9.185</span><span class="stat-label">Registros del directorio</span></div>
             <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">Tipos de voz</span></div>
             <div class="stat-item"><span class="stat-num">48</span><span class="stat-label">Resultados por página</span></div>
         </div>
@@ -135,7 +135,7 @@
         var ch = c.replace('#','%23');
         var words = a.n.trim().split(/\s+/);
         var initials = (words.length>=2 ? words[0][0]+words[1][0] : a.n.slice(0,2)).toUpperCase();
-        var svg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='440'%3E%3Crect width='400' height='440' fill='%230d0a1f'/%3E%3Ctext x='200' y='260' font-family='Arial' font-weight='900' font-size='140' fill='"+ch+"' text-anchor='middle'%3E"+encodeURIComponent(initials)+"%3C/text%3E%3C/svg%3E";
+        var svg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='440'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233b2a7a'/%3E%3Cstop offset='1' stop-color='%23171233'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='440' fill='url(%23g)'/%3E%3Ccircle cx='200' cy='185' r='92' fill='rgba(255,255,255,.10)' stroke='"+ch+"' stroke-width='7'/%3E%3Ctext x='200' y='232' font-family='Arial' font-weight='900' font-size='104' fill='%23ffffff' text-anchor='middle'%3E"+encodeURIComponent(initials)+"%3C/text%3E%3Ctext x='200' y='352' font-family='Arial' font-weight='800' font-size='34' fill='%23d6d0f5' text-anchor='middle'%3EHarmiq%3C/text%3E%3C/svg%3E";
         return '<a href="/artistas/'+escHtml(a.s)+'/" class="artist-card" data-name="'+escHtml(a.n.toLowerCase())+'" data-type="'+escHtml((a.v||'').toLowerCase())+'">'
             +'<div class="card-img-wrap">'
             +'<img src="'+svg+'" data-artist="'+escHtml(a.n)+'" alt="'+escHtml(a.n)+'" loading="lazy" class="artist-img">'

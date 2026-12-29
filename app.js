@@ -866,20 +866,20 @@ function injectUI() {
           </div>
 
           <!-- BOTÓN GRABAR / DETENER -->
-          <button class="hm-btn" id="record-btn" style="min-width:280px; font-size:1.1rem; padding:1.2rem; display:flex; align-items:center; justify-content:center; gap:10px">
+          <button class="hm-btn" id="record-btn" style="min-width:min(280px,100%);max-width:100%; font-size:1.1rem; padding:1.2rem; display:flex; align-items:center; justify-content:center; gap:10px">
             <span id="_mic_bullet" style="display:none; width:12px; height:12px; background:#ff4757; border-radius:50%; animation:pulse-red 1s infinite"></span>
             <span id="btn-record-text">Pulsar para Grabar</span>
           </button>
 
           <!-- BOTÓN ANALIZAR (Visible tras grabación o subida) -->
-          <button id="analyze-btn" class="hm-btn" style="min-width:300px; font-size:1.2rem; padding:1.4rem; display:none; background:linear-gradient(135deg, #FF4FA3, #7C4DFF); border:none; box-shadow:0 10px 30px rgba(124,77,255,0.4); border-radius:100px; color:#fff; font-weight:900; cursor:pointer" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+          <button id="analyze-btn" class="hm-btn" style="min-width:min(300px,100%);max-width:100%; font-size:1.2rem; padding:1.4rem; display:none; background:linear-gradient(135deg, #FF4FA3, #7C4DFF); border:none; box-shadow:0 10px 30px rgba(124,77,255,0.4); border-radius:100px; color:#fff; font-weight:900; cursor:pointer" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
             🚀 ANALIZAR MI VOZ AHORA
           </button>
 
           <div style="color:var(--m); font-size:0.9rem; margin:0.4rem 0" id="_or_el">o también</div>
 
           <!-- BOTÓN SUBIR ARCHIVO -->
-          <button id="_upload_btn_trigger" style="background:transparent; border:1px solid var(--glass-border); color:var(--t); padding:0.8rem 2rem; border-radius:100px; font-weight:700; cursor:pointer; transition:0.3s; min-width:240px" onmouseover="this.style.borderColor='var(--p)'" onmouseout="this.style.borderColor='var(--glass-border)'">
+          <button id="_upload_btn_trigger" style="background:transparent; border:1px solid var(--glass-border); color:var(--t); padding:0.8rem 2rem; border-radius:100px; font-weight:700; cursor:pointer; transition:0.3s; min-width:min(240px,100%);max-width:100%" onmouseover="this.style.borderColor='var(--p)'" onmouseout="this.style.borderColor='var(--glass-border)'">
             📁 <span id="_upload_btn_el">Subir archivo de audio</span>
           </button>
         </div>
@@ -898,7 +898,6 @@ function injectUI() {
         </div>
 
         <div id="_file_name" style="margin-top:1rem; font-weight:800; color:var(--p); font-size:1.1rem"></div>
-        <div style="font-size:0.6rem; color:rgba(255,255,255,0.1); margin-top:2rem">Build v${APP_VERSION}</div>
       </div>
       
       <input type="file" id="_file_inp" accept="audio/*" style="display:none">

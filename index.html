@@ -77,7 +77,10 @@
         /* ── MAIN ANALYZER CARD ── */
         .analyzer-section{padding:1.5rem 0;text-align:center}
         .analyzer-card{background:linear-gradient(165deg, #130F2A 0%, #05040D 100%);border:1px solid rgba(124,77,255,0.3);border-radius:48px;padding:2.5rem 5%;box-shadow:0 40px 100px rgba(0,0,0,0.6);position:relative;overflow:hidden}
-        .analyzer-card::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle, rgba(124,77,255,0.05) 0%, transparent 70%);pointer-events:none}
+        .analyzer-card::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle, rgba(124,77,255,0.05) 0%, transparent 70%);pointer-events:none;z-index:0}
+        .analyzer-card>*{position:relative;z-index:1}
+        .analyzer-card h1,.analyzer-card p,.analyzer-card #app{opacity:1;visibility:visible}
+        .analyzer-card h1{color:#fff}
 
         .analyzer-card h1{font-size:clamp(2.2rem, 6vw, 4rem);font-weight:900;margin-bottom:0.8rem;letter-spacing:-0.04em}
         .analyzer-card p{color:var(--m);font-size:1.1rem;max-width:600px;margin:0 auto 1.2rem}
@@ -137,12 +140,14 @@
         .mosaic-item .type{font-size:0.7rem; color:var(--a); font-weight:800; text-transform:uppercase;}
 
         @media(max-width:859px){
+            nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,4,13,.97)}
             .analyzer-card{padding:2rem 1.5rem;border-radius:30px;text-align:center}
             .analyzer-card p{margin-bottom:1.5rem}
             .hub-grid{grid-template-columns:1fr}
             .artist-mosaic{grid-template-columns:repeat(2,1fr); gap:1rem;}
             .artist-feature{padding:2rem 1.5rem;}
         }
+        @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
     </style>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0S4XEG0J2M"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0S4XEG0J2M');</script>
@@ -315,7 +320,7 @@
 <!-- Scripts -->
 <script src="/modul-catala-v3.js"></script>
 <script src="/config.js"></script>
-<script src="/app.js?v=10.13"></script>
+<script src="/app.js?v=10.14"></script>
 
 </body>
 </html>
