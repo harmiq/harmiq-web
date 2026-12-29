@@ -86,10 +86,11 @@
   },
   {
    "slug": "alec-benjamin",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 28,
@@ -232,10 +233,11 @@
   },
   {
    "slug": "ashe",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 39,
@@ -550,10 +552,11 @@
   },
   {
    "slug": "danny-ocean",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 33,
@@ -761,10 +764,11 @@
   },
   {
    "slug": "estela-nu-ez",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 37,
@@ -1186,10 +1190,11 @@
   },
   {
    "slug": "kendrick-lamar",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 34,
@@ -1317,10 +1322,11 @@
   },
   {
    "slug": "lit-killah",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 27,
@@ -1363,10 +1369,11 @@
   },
   {
    "slug": "maelo-ruiz",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 29,
@@ -1754,10 +1761,11 @@
   },
   {
    "slug": "pablo-alboran",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 31,
@@ -1800,10 +1808,11 @@
   },
   {
    "slug": "phoebe-bridgers",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 45,
@@ -2130,10 +2139,11 @@
   },
   {
    "slug": "troye-sivan",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
     "search-console>=20-impresiones",
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 29,
