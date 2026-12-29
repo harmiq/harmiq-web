@@ -61,7 +61,7 @@ function getPremiumFooterHTML() {
     return `
     <footer style="padding:4rem 2rem; background:rgba(5,5,10,1); border-top:1px solid rgba(255,255,255,0.05); text-align:center">
         <div style="max-width:800px; margin:0 auto; margin-bottom:2.5rem; color:#6B7280; font-size:0.8rem; line-height:1.6">
-            <p><strong>Aviso Legal y Transparencia:</strong> Harmiq es una plataforma de análisis vocal y recomendación. No gestionamos pagos directos; todas las transacciones de cursos (Udemy) y equipamiento (Amazon) se realizan de forma segura en sus respectivas plataformas oficiales.</p>
+            <p><strong>Aviso Legal y Transparencia:</strong> Harmiq es una plataforma de análisis vocal y recomendación. No gestionamos pagos directos; todas las transacciones de cursos (Udemy) y equipamiento se realizan de forma segura en sus respectivas plataformas oficiales.</p>
         </div>
         <p style="color:#9CA3AF; font-size:0.85rem">© 2026 Harmiq · Inteligencia Artificial Vocal · <a href="/sobre/" style="color:#7C4DFF; text-decoration:none">Sobre</a> · <a href="/metodologia/" style="color:#7C4DFF; text-decoration:none">Metodología</a> · <a href="/contacto/" style="color:#7C4DFF; text-decoration:none">Contacto</a> · <a href="/politica-privacidad/" style="color:#7C4DFF; text-decoration:none">Privacidad</a> · <a href="/cookies/" style="color:#7C4DFF; text-decoration:none">Cookies</a> · <a href="/terminos/" style="color:#7C4DFF; text-decoration:none">Términos</a></p>
     </footer>`;
@@ -1271,7 +1271,7 @@ function getHomeStudioHTML(voiceType) {
 
   const p = packs[voiceType] || packs["default"];
   
-  const getL = (item) => `https://www.${getAmazonDomain()}/s?k=${encodeURIComponent(shieldAmazonQuery(item.name + ' Microphone Recording'))}&tag=${tag}`;
+  const getL = (item) => "/home-studio.html";
 
   return `
     <div class="hs-packs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:20px">
@@ -1301,7 +1301,7 @@ function getHomeStudioHTML(voiceType) {
 /**
  * getAmazonHtml(voiceType)
  * Usa monetizationDb (monetization.json) para mostrar una recomendación de
- * micrófono personalizada por tipo de voz, con enlace de afiliado Amazon.
+ * micrófono personalizada por tipo de voz, con enlace a la guía Home Studio.
  */
 function getAmazonHtml(voiceType) {
   if (!monetizationDb || !monetizationDb.logic || !monetizationDb.logic.voice_profiles) return "";
@@ -1318,7 +1318,7 @@ function getAmazonHtml(voiceType) {
   // 🎙️ MEJORA: Búsqueda explícita de micrófonos para evitar que aparezca música del artista
   const micQuery = `${micName} Microphone Recording`;
   const clean   = shieldAmazonQuery(micQuery);
-  const amzLink = `https://www.${getAmazonDomain()}/s?k=${encodeURIComponent(clean)}&tag=harmiqapp-20`;
+  const amzLink = "/home-studio.html";
   
   return `
     <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);
@@ -1342,7 +1342,7 @@ function getAmazonHtml(voiceType) {
         font-size:.85rem;font-weight:900;padding:.6rem 1.4rem;border-radius:12px;
         text-decoration:none;transition:transform 0.2s" 
         onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-        🛒 Ver precio en Amazon
+        🎧 Ver guía Home Studio
       </a>
       <div style="border-top:1px solid rgba(255,255,255,0.05); padding-top:1.5rem">
         <h4 style="font-size:0.9rem; margin-bottom:1rem; color:#fff">📦 Packs Home Studio Completos</h4>
@@ -1353,7 +1353,7 @@ function getAmazonHtml(voiceType) {
 
 /**
  * getAmazonAffiliateLink(voiceType)
- * Versión ligera que devuelve solo la URL de afiliado Amazon para el tipo de voz
+ * Versión ligera que devuelve la guía Home Studio para el tipo de voz
  */
 function getAmazonAffiliateLink(voiceType) {
   if (!monetizationDb || !monetizationDb.logic) return null;
@@ -1367,7 +1367,7 @@ function getAmazonAffiliateLink(voiceType) {
   if (!profile || !profile.recommended_models || !profile.recommended_models.length) return null;
   const micName = profile.recommended_models[0];
   const clean   = shieldAmazonQuery(micName);
-  return `https://www.${getAmazonDomain()}/s?k=${encodeURIComponent(clean)}&tag=${monetizationDb.config?.affiliate_id||"harmiqapp-20"}`;
+  return `/home-studio.html"harmiqapp-20"}`;
 }
 
 /**
@@ -1386,7 +1386,7 @@ function getAmazonBox(voiceType) {
   if (!profile || !profile.recommended_models || !profile.recommended_models.length) return "";
   const micName = profile.recommended_models[0];
   const clean   = shieldAmazonQuery(micName);
-  const link = `https://www.${getAmazonDomain()}/s?k=${encodeURIComponent(clean)}&tag=${monetizationDb.config?.affiliate_id||"harmiqapp-20"}`;
+  const link = `/home-studio.html"harmiqapp-20"}`;
   return `
     <div class="cta-box" style="border:2px solid var(--gold,#FFD700);margin-top:20px;
       padding:1.1rem;border-radius:16px;background:rgba(255,215,0,.05)">
@@ -1397,10 +1397,10 @@ function getAmazonBox(voiceType) {
         Como ${trV("_vt_names", voiceType) || vtKey}, el micro ideal para tus armónicos es el <b>${micName}</b>.
         <br><span style="color:#9CA3AF;font-size:.8rem">${profile.characteristics}</span>
       </p>
-      <a href="https://www.${getAmazonDomain()}/s?k=${encodeURIComponent(micName + ' Microphone')}&tag=harmiqapp-20" target="_blank" rel="noopener sponsored"
+      <a href="/home-studio.html" target="_blank" rel="noopener sponsored"
         style="display:inline-block;background:#FF9900;color:#000;font-weight:900;
         font-size:.85rem;padding:.5rem 1.1rem;border-radius:10px;text-decoration:none">
-        🛒 Ver en Amazon →
+        🎧 Ver guía Home Studio →
       </a>
     </div>`;
 }
@@ -1419,7 +1419,7 @@ function getUdemyBox(voiceType) {
     "contralto":   "contralto tecnica vocal canto",
     "countertenor":"countertenor singing technique"
   }[voiceType] || "tecnica vocal canto";
-  const udemyUrl = `https://www.udemy.com/courses/search/?q=${encodeURIComponent(vtQuery)}&src=ukw&tag=harmiqapp-20`;
+  const udemyUrl = "/recursos/udemy-canto/";
   const vtName = trV("_vt_names", voiceType);
   return `
     <div style="background:linear-gradient(135deg,rgba(164,53,240,0.1),rgba(124,77,255,0.1));
@@ -1428,9 +1428,9 @@ function getUdemyBox(voiceType) {
       <div style="font-size:2.2rem">🎓</div>
       <div style="flex:1">
         <h3 style="font-size:1.1rem; color:#fff; margin-bottom:.3rem">Cursos de técnica vocal para ${vtName}</h3>
-        <p style="font-size:.85rem; color:#D1D5DB">Formación específica para tu tipo de voz con expertos en Udemy.</p>
+        <p style="font-size:.85rem; color:#D1D5DB">Formación específica para tu tipo de voz con expertos en Udemy. Enlace de afiliado en la guía, sin coste adicional para ti.</p>
       </div>
-      <a href="${udemyUrl}" target="_blank" style="background:#A435F0; color:#fff; padding:.7rem 1.2rem; border-radius:10px; text-decoration:none; font-weight:900; font-size:.85rem; white-space:nowrap">Ver Cursos →</a>
+      <a href="${udemyUrl}" style="background:#A435F0; color:#fff; padding:.7rem 1.2rem; border-radius:10px; text-decoration:none; font-weight:900; font-size:.85rem; white-space:nowrap">Ver Cursos →</a>
     </div>
   `;
 }
@@ -3079,11 +3079,11 @@ function renderVozPage(slug) {
           ${i===0?'<span style="background:'+data.color+'22;color:'+data.color+';font-size:.65rem;font-weight:700;padding:.1rem .45rem;border-radius:20px;margin-left:.4rem">★ Recomendado</span>':''}
         </div>
         <div style="font-size:.8rem;color:#9CA3AF;margin-bottom:.55rem;line-height:1.5">${m.reason}</div>
-        <a href="https://www.${amzDomain}/s?k=${encodeURIComponent(m.search)}&tag=${AFFILIATE_ID}"
+        <a href="/home-studio.html"
           target="_blank" rel="noopener sponsored"
           style="display:inline-block;background:linear-gradient(135deg,#FF9F1C,#FF4FA3);color:#fff;
           font-size:.78rem;font-weight:700;padding:.35rem .8rem;border-radius:8px;text-decoration:none">
-          Ver precio en Amazon ${currency} →
+          Ver guía Home Studio →
         </a>
       </div>
     </div>`).join("");
@@ -3114,7 +3114,7 @@ function renderVozPage(slug) {
         <div style="display:flex;align-items:center;justify-content:space-between;
           padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.05)">
           <span style="font-size:.82rem;color:#D1D5DB">🎛️ ${item.name}</span>
-          <a href="https://www.${amzDomain}/s?k=${encodeURIComponent(item.search)}&tag=${AFFILIATE_ID}"
+          <a href="/home-studio.html"
             target="_blank" rel="noopener sponsored"
             style="font-size:.72rem;font-weight:700;color:${data.color};text-decoration:none;
             background:${data.color}15;padding:.2rem .55rem;border-radius:8px;white-space:nowrap">
@@ -3312,7 +3312,7 @@ function renderVozPage(slug) {
       🎙️ Mejores micrófonos para voz de ${capSlug}
     </h2>
     <p style="color:#6B7280;font-size:.85rem;margin-bottom:1rem">
-      Seleccionados por frecuencia de respuesta óptima para este tipo de voz. Links de Amazon.
+      Seleccionados por frecuencia de respuesta óptima para este tipo de voz. Recomendaciones editoriales de Harmiq.
     </p>
     <div style="display:flex;flex-direction:column;gap:.75rem;margin-bottom:1rem">
       ${micCards}
@@ -3331,13 +3331,13 @@ function renderVozPage(slug) {
       🎛️ Monta tu Home Studio para voz de ${capSlug}
     </h2>
     <p style="color:#6B7280;font-size:.85rem;margin-bottom:1rem">
-      4 niveles según tu presupuesto. Todos los links llevan a Amazon con el mejor precio actual.
+      4 niveles según tu presupuesto. Compara niveles y equipo en nuestra guía de Home Studio.
     </p>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem">
       ${studioHTML}
     </div>
     <p style="font-size:.72rem;color:#4B5563;margin-top:.75rem;text-align:center">
-      * Links de afiliado Amazon · Harmiq recibe una pequeña comisión sin coste para ti
+      * Recomendaciones editoriales · Sin enlaces de afiliado de Amazon
     </p>
   </div>
 
@@ -3497,7 +3497,7 @@ function getUdemyBannerHTML() {
             <h4 style="font-family:'Baloo 2',sans-serif; font-size:1.15rem; margin-bottom:.3rem; color:#fff">¿Quieres dejar de ser un aficionado?</h4>
             <p style="font-size:.85rem; color:#A5B4FC; line-height:1.4">Certifícate con nuestro curso profesional y domina los escenarios con técnica vocal de élite.</p>
         </div>
-        <a href="${window.UDEMY_LINK || 'https://www.udemy.com/?p=harmiq'}" target="_blank" style="background:#7C4DFF; color:#fff; padding:.7rem 1.2rem; border-radius:12px; text-decoration:none; font-weight:800; font-size:.85rem; white-space:nowrap; box-shadow:0 4px 15px rgba(124,77,255,0.4)">Inscribirme Ahora</a>
+        <a href="${window.UDEMY_LINK || '/recursos/udemy-canto/'}" target="_blank" style="background:#7C4DFF; color:#fff; padding:.7rem 1.2rem; border-radius:12px; text-decoration:none; font-weight:800; font-size:.85rem; white-space:nowrap; box-shadow:0 4px 15px rgba(124,77,255,0.4)">Inscribirme Ahora</a>
     </div>`;
 }
 
@@ -3509,15 +3509,15 @@ function getHomeStudioHTML() {
         <h2 style="font-family:'Baloo 2',sans-serif; text-align:center; margin-bottom:2rem; background:linear-gradient(135deg,#fff,#FF9900); -webkit-background-clip:text; -webkit-text-fill-color:transparent">🎙️ Domina tu Home Studio</h2>
         <div class="amazon-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem">
             ${[
-                {name: "Pack Iniciación (Behringer)", url: "https://www.amazon.es/s?k=pack+home+studio+behringer+u-phoria&tag=harmiqapp-21"},
-                {name: "Pack Pro Vocals (Rode)", url: "https://www.amazon.es/s?k=Rode+NT1+5th+Gen+Studio+Pack&tag=harmiqapp-21"},
-                {name: "Pack Podcaster (Shure)", url: "https://www.amazon.es/s?k=Shure+MV7+Podcast+Kit&tag=harmiqapp-21"},
-                {name: "Pack Studio Elite (Neumann)", url: "https://www.amazon.es/s?k=Neumann+TLM+103+Studio+Set&tag=harmiqapp-21"}
+                {name: "Pack Iniciación (Behringer)", url: "/home-studio.html"},
+                {name: "Pack Pro Vocals (Rode)", url: "/home-studio.html"},
+                {name: "Pack Podcaster (Shure)", url: "/home-studio.html"},
+                {name: "Pack Studio Elite (Neumann)", url: "/home-studio.html"}
             ].map(p => `
                 <div class="amazon-card" style="background:rgba(255,255,255,0.03); padding:1.2rem; border-radius:20px; text-align:center; border:1px solid rgba(255,255,255,0.05); transition:all 0.3s">
                     <div style="font-size:2rem; margin-bottom:0.5rem">📦</div>
                     <h3 style="font-size:1rem; margin-bottom:0.8rem; color:#fff">${p.name}</h3>
-                    <a href="${cleanLink(p.url)}" target="_blank" class="btn-amazon" style="display:inline-block; padding:0.5rem 1rem; background:#FF9900; color:#000; font-weight:700; border-radius:10px; font-size:0.85rem; text-decoration:none">Ver en Amazon</a>
+                    <a href="${cleanLink(p.url)}" target="_blank" class="btn-amazon" style="display:inline-block; padding:0.5rem 1rem; background:#FF9900; color:#000; font-weight:700; border-radius:10px; font-size:0.85rem; text-decoration:none">Ver guía Home Studio</a>
                 </div>
             `).join('')}
         </div>
@@ -3584,7 +3584,7 @@ function loadComunidadPage() {
                 <div style="font-size:2rem; margin-bottom:.8rem">🎓</div>
                 <h3 style="font-size:1.1rem; margin-bottom:.5rem">Academia Harmiq</h3>
                 <p style="font-size:.85rem; color:#6B7280; margin-bottom:1.5rem">Certifícate con cursos profesionales en Udemy.</p>
-                <a href="${UDEMY_LINK}" target="_blank" style="display:inline-block; background:rgba(6,214,160,.2); color:#06D6A0; border:1px solid rgba(6,214,160,.3); padding:.6rem 1.2rem; border-radius:12px; font-weight:700; text-decoration:none">
+                <a href="/recursos/udemy-canto/" style="display:inline-block; background:rgba(6,214,160,.2); color:#06D6A0; border:1px solid rgba(6,214,160,.3); padding:.6rem 1.2rem; border-radius:12px; font-weight:700; text-decoration:none">
                     Ver Cursos
                 </a>
             </div>
@@ -3599,7 +3599,7 @@ function loadComunidadPage() {
         </div>
 
         <div style="margin-top:3rem; padding:1.5rem; background:rgba(255,255,255,.03); border-radius:20px; font-size:.8rem; color:#6B7280; line-height:1.7; text-align:center">
-            <strong>Protección Legal:</strong> Harmiq es una plataforma de análisis y recomendación. No gestionamos pagos directos; las transacciones de cursos y equipos se realizan de forma segura en Udemy y Amazon.
+            <strong>Protección Legal:</strong> Harmiq es una plataforma de análisis y recomendación. No gestionamos pagos directos; las transacciones de cursos y equipos se realizan de forma segura en Udemy.
         </div>
     </div>
     `;
