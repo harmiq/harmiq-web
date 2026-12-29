@@ -1,18 +1,29 @@
 #!/usr/bin/env node
 // Aplica la política de indexación de Harmiq por lotes, de forma idempotente.
 //
-// Fuente de verdad: data/indexable-artists.json (lista blanca de 194 artistas
-// aprobada por David el 2026-12-29: editorial nivel 1/2 + fichas con
-// >=20 impresiones o >=1 clic en Search Console, periodo 2026-03-19 a
-// 2026-12-27).
+// Fuentes de verdad:
+// - data/indexable-artists.json: lista blanca de artistas indexables aprobada
+//   por David el 2026-12-29 (194 en el lote 1; 195 desde el PR #12, que añade
+//   Beyoncé enriquecida a nivel 2): editorial nivel 1/2 + fichas con
+//   >=20 impresiones o >=1 clic en Search Console, periodo 2026-03-19 a
+//   2026-12-27.
+// - data/search-console-performance-artists.json: 970 fichas con fila en el
+//   informe Rendimiento (top 1.000 páginas) del mismo periodo.
 //
 // Uso:
 //   node scripts/apply-indexation.mjs --batch derived-unresolved           (dry-run)
-//   node scripts/apply-indexation.mjs --batch derived-unresolved --apply   (escribe)
-//   node scripts/apply-indexation.mjs --batch derived-unresolved --check   (verifica, exit 1 si falla)
+//   node scripts/apply-indexation.mjs --batch directory-no-performance --apply
+//   node scripts/apply-indexation.mjs --batch directory-no-performance --check
 //
-// Lote "derived-unresolved": inserta <meta name="robots" content="noindex,follow">
-// en fichas derivadas/compuestas y sin resolver que NO estén en la lista blanca.
+// Lotes:
+// - "derived-unresolved" (lote 1, PR #8): derivadas/compuestas y sin resolver
+//   fuera de la lista blanca (2.743 fichas).
+// - "directory-no-performance" (lote 2): fichas de directorio SIN fila en
+//   Rendimiento y fuera de la lista blanca (8.225 fichas). Las 769 de
+//   directorio con fila pero fuera de la lista blanca son el lote 3 y este
+//   lote no las toca.
+//
+// En ambos casos se inserta <meta name="robots" content="noindex,follow">.
 // Las fichas siguen accesibles desde el buscador interno y el analizador;
 // no se toca contenido, canonical, sitemap ni robots.txt. Google debe poder
 // rastrearlas para ver la directiva, por eso no se bloquean en robots.txt.
@@ -88,6 +99,19 @@ export function classifySlug(slug, { directory, editorial, html }) {
   return 'unresolved';
 }
 
+export const BATCHES = ['derived-unresolved', 'directory-no-performance'];
+
+// Objetivo de un lote: nunca una ficha de la lista blanca. En el lote 2,
+// además, nunca una ficha con fila en Rendimiento (esas 769 de directorio
+// fuera de la lista blanca son el lote 3) ni una derivada/sin resolver
+// (ya tratadas en el lote 1) ni una editorial.
+export function isBatchTarget(batch, cls, slug, { keep, performance }) {
+  if (keep.has(slug)) return false;
+  if (batch === 'derived-unresolved') return cls === 'derived' || cls === 'unresolved';
+  if (batch === 'directory-no-performance') return cls === 'directory' && !performance.has(slug);
+  return false;
+}
+
 function main() {
   const args = process.argv.slice(2);
   const batch = args[args.indexOf('--batch') + 1];
@@ -95,13 +119,20 @@ function main() {
   const check = args.includes('--check');
   const rootArg = args.indexOf('--root');
   const root = rootArg >= 0 ? args[rootArg + 1] : join(dirname(fileURLToPath(import.meta.url)), '..');
-  if (batch !== 'derived-unresolved') {
+  if (!BATCHES.includes(batch)) {
     console.error('Lote no soportado todavía:', batch);
     process.exit(2);
   }
   const wlArg = args.indexOf('--whitelist');
   const whitelist = JSON.parse(readFileSync(wlArg >= 0 ? args[wlArg + 1] : join(root, 'data/indexable-artists.json'), 'utf8'));
   const keep = new Set(whitelist.artists.map((a) => a.slug));
+  let performance = new Set();
+  if (batch === 'directory-no-performance') {
+    const perfArg = args.indexOf('--performance');
+    const perfData = JSON.parse(readFileSync(
+      perfArg >= 0 ? args[perfArg + 1] : join(root, 'data/search-console-performance-artists.json'), 'utf8'));
+    performance = new Set(perfData.artists.map((a) => a.slug));
+  }
   const directory = new Set(JSON.parse(readFileSync(join(root, 'artistas/index.json'), 'utf8')).map((x) => x.s));
   const editorial = JSON.parse(readFileSync(join(root, 'artistas/editorial-profiles.json'), 'utf8')).artists;
   const slugs = readdirSync(join(root, 'artistas'), { withFileTypes: true })
@@ -110,6 +141,11 @@ function main() {
     .sort();
 
   const counts = {};
+  const classBySlug = new Map();
+  const noindexByClassBefore = {};
+  let noindexBefore = 0;
+  let protectedDirectoryWithPerformance = 0;
+  let protectedDirectoryWithPerformanceNoindex = 0;
   let targets = 0, alreadyOk = 0, wouldChange = 0, changed = 0;
   const problems = [];
   const examples = [];
@@ -118,11 +154,20 @@ function main() {
     const html = readFileSync(path, 'utf8');
     const cls = classifySlug(slug, { directory, editorial, html });
     counts[cls] = (counts[cls] || 0) + 1;
+    classBySlug.set(slug, cls);
+    if (hasNoindex(html)) {
+      noindexBefore++;
+      noindexByClassBefore[cls] = (noindexByClassBefore[cls] || 0) + 1;
+    }
+    if (cls === 'directory' && performance.has(slug) && !keep.has(slug)) {
+      protectedDirectoryWithPerformance++;
+      if (hasNoindex(html)) protectedDirectoryWithPerformanceNoindex++;
+    }
     if (keep.has(slug)) {
       if (hasNoindex(html)) problems.push(`lista blanca con noindex: ${slug}`);
       continue;
     }
-    if (cls !== 'derived' && cls !== 'unresolved') continue;
+    if (!isBatchTarget(batch, cls, slug, { keep, performance })) continue;
     targets++;
     if (countRobotsMeta(html) > 1) problems.push(`meta robots duplicada: ${slug}`);
     const next = withNoindex(html);
@@ -136,17 +181,21 @@ function main() {
   if (existsSync(sitemapPath)) {
     const sitemap = readFileSync(sitemapPath, 'utf8');
     for (const slug of slugs) {
-      if (!keep.has(slug) && sitemap.includes(`/artistas/${slug}/`)) {
-        const html = readFileSync(join(root, 'artistas', slug, 'index.html'), 'utf8');
-        const cls = classifySlug(slug, { directory, editorial, html });
-        if (cls === 'derived' || cls === 'unresolved') problems.push(`objetivo del lote en sitemap: ${slug}`);
+      if (isBatchTarget(batch, classBySlug.get(slug), slug, { keep, performance })
+          && sitemap.includes(`/artistas/${slug}/`)) {
+        problems.push(`objetivo del lote en sitemap: ${slug}`);
       }
     }
   }
   console.log(JSON.stringify({
     batch, mode: apply ? 'apply' : check ? 'check' : 'dry-run',
     physical: slugs.length, counts, whitelist: keep.size,
-    targets, alreadyOk, wouldChange, changed, examples, problems,
+    performance: performance.size,
+    targets, alreadyOk, wouldChange, changed, examples,
+    noindexBefore, noindexByClassBefore,
+    protectedDirectoryWithPerformance,
+    protectedDirectoryWithPerformanceNoindex,
+    problems,
   }, null, 1));
   if (problems.length) process.exit(1);
   if (check && wouldChange > 0) process.exit(1);

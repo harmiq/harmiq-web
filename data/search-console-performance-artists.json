@@ -1,0 +1,4866 @@
+{
+ "description": "Fichas de artista con fila en el informe Rendimiento (top 1.000 páginas) de Google Search Console. Sirve para separar el lote 2 de indexación (directorio sin fila: 8.225) del lote 3 (directorio con fila pero fuera de lista blanca: 769, no tocar todavía).",
+ "source": "Google Search Console, informe Rendimiento sin filtrar exportado el 2026-12-29; datos reales 2026-03-19 a 2026-12-27. Sin datos personales: solo slugs y métricas agregadas por URL.",
+ "generated": "2026-12-29",
+ "count": 970,
+ "by_class_at_generation": {
+  "derived": 15,
+  "directory": 943,
+  "editorial-L1": 2,
+  "editorial-L2": 6,
+  "not-physical": 2,
+  "unresolved": 2
+ },
+ "artists": [
+  {
+   "slug": "2pac",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "50-cent",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "6ix9ine",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "6ynthmane-rxdxvil",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "8-kalacas",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "a-day-to-remember",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "a-tribe-called-quest",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "abel-pintos",
+   "impressions": 6,
+   "clicks": 1
+  },
+  {
+   "slug": "adalberto-santiago",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "adele",
+   "impressions": 59,
+   "clicks": 0
+  },
+  {
+   "slug": "adelyn-paik",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ado",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "adrian-barba",
+   "impressions": 96,
+   "clicks": 2
+  },
+  {
+   "slug": "adrianne-lenker",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "agalloch",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "agoria",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "aim",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "aitana",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "akon",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "slug": "ala-jaza",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "slug": "alabama-shakes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "alan-jackson",
+   "impressions": 21,
+   "clicks": 0
+  },
+  {
+   "slug": "alan-walker",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "alaska-y-dinarama",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "alberto-vazquez",
+   "impressions": 38,
+   "clicks": 0
+  },
+  {
+   "slug": "alec-benjamin",
+   "impressions": 28,
+   "clicks": 1
+  },
+  {
+   "slug": "alejandro-fern-ndez",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "alejandro-sanz",
+   "impressions": 38,
+   "clicks": 0
+  },
+  {
+   "slug": "alem-o-do-forr",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "alessandro-safina",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "alessia-cara",
+   "impressions": 22,
+   "clicks": 0
+  },
+  {
+   "slug": "alex-campos",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "alex-ubago",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "alicia-keys",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "aline-barros",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "alison-moyet",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "alka-yagnik",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "almeyda",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "alter-bridge",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "alvaro-diaz",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "alvaro-soler",
+   "impressions": 20,
+   "clicks": 0
+  },
+  {
+   "slug": "amaral",
+   "impressions": 7,
+   "clicks": 1
+  },
+  {
+   "slug": "amaury-vassili",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "amy-adams",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "ana-carolina",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "ana-gabriel",
+   "impressions": 22,
+   "clicks": 0
+  },
+  {
+   "slug": "ana-mena",
+   "impressions": 19,
+   "clicks": 0
+  },
+  {
+   "slug": "ana-torroja",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "anabantha",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "analy",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "andr-s-calamaro",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "andr-valad-o",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "andra-day",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "andrea-bocelli",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "andrew-lloyd-webber-emmy-rossum",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "andy-luxx",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "andy-williams",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "angelica-maria",
+   "impressions": 20,
+   "clicks": 1
+  },
+  {
+   "slug": "angus-julia-stone",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "animal",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "anirap",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "anitta",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "anne-marie",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "annie-lennox",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "anthony-hamilton",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "antonio-jos",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "antonio-orozco",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "anuel-aa",
+   "impressions": 60,
+   "clicks": 1
+  },
+  {
+   "slug": "arca",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ariana-grande",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "artista-especial-221",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "artista-especial-230",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ashe",
+   "impressions": 39,
+   "clicks": 1
+  },
+  {
+   "slug": "ashes-remain",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "ashnikko",
+   "impressions": 15,
+   "clicks": 2
+  },
+  {
+   "slug": "asian-kung-fu-generation",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "attaque-77",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ava-max",
+   "impressions": 25,
+   "clicks": 0
+  },
+  {
+   "slug": "avenged-sevenfold",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "avicii",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "avril-lavigne",
+   "impressions": 52,
+   "clicks": 0
+  },
+  {
+   "slug": "avslut",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ayesha-erotica",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "ayra-starr",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "baby-rasta-gringo",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "babymetal",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "bad-bunny",
+   "impressions": 547,
+   "clicks": 0
+  },
+  {
+   "slug": "bad-gyal",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "bahamas",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "balbi-el-chamako",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bandalos-chinos",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "slug": "barbados",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "barry-manilow",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "barry-white",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "bastille",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "bea-miller",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "beabadoobee",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "beach-bunny",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bebe-neuwirth",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "bebe-rexha",
+   "impressions": 36,
+   "clicks": 0
+  },
+  {
+   "slug": "bebe-rexha-nathan-dawe",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "becky-g",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "beenie-man",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "belchior",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bella-poarch",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "belle",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ben-e-king",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ben-platt",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "bennett-coast",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "benny-andersson",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "benson-boone",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "berry-goodman",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "bersuit-vergarabat",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bethel-music-brian-johnson-jenn-johnson",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "bill-haley",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "billie-eilish",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "billy-joel",
+   "impressions": 17,
+   "clicks": 0
+  },
+  {
+   "slug": "billy-preston",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "billy-ray-cyrus",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "billy-squier",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "birkan-nasuho-lu",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "black-coffee",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "black-eyed-peas",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "blake-shelton",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "bloodbound",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bob-seger",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "bobby-valentin",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bobby-vinton",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "bounty-killer",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "boys",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "brandi-carlile",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "brandon-lake",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "brett-eldredge",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bring-me-the-horizon",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "brray",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "bruce-springsteen",
+   "impressions": 33,
+   "clicks": 0
+  },
+  {
+   "slug": "bryan-adams",
+   "impressions": 42,
+   "clicks": 0
+  },
+  {
+   "slug": "buddy-holly",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "buffalo-springfield",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "bugle",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "bullet-for-my-valentine",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "caetano-veloso",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "caifanes",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "cali-y-el-dandee",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "calibre",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "caloncho",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "calvin-harris",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "camila-cabello",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "capleton",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "cardi-b",
+   "impressions": 28,
+   "clicks": 0
+  },
+  {
+   "slug": "carl-douglas",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "carlos-baute-marta-s-nchez",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "carola",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "carpathian-forest",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "carrie-underwood",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "celia-cruz",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "chaka-khan",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "chappell-roan",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "charli-xcx",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "charly-garc-a",
+   "impressions": 45,
+   "clicks": 3
+  },
+  {
+   "slug": "chemistry",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "cheo-feliciano",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "childish-gambino",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "china-anne-mcclain-disney",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "chino-nacho",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "chit-ozinho-xoror",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "chris-brown",
+   "impressions": 17,
+   "clicks": 0
+  },
+  {
+   "slug": "chris-stapleton",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "christian-french",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "christina-perri",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "christopher-cross",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "chuy-lizarraga-y-su-banda-tierra-sinaloe",
+   "impressions": 34,
+   "clicks": 0
+  },
+  {
+   "slug": "ciara",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "cigarettes-after-sex",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "clairo",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "clara-nunes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "cliff-richard",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "cliff-richard-the-shadows",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "cody-fry",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "coldplay",
+   "impressions": 44,
+   "clicks": 0
+  },
+  {
+   "slug": "company",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "complex",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "conan-gray",
+   "impressions": 27,
+   "clicks": 0
+  },
+  {
+   "slug": "corinne-bailey-rae",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "cro",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "crossfade",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "crystal-castles",
+   "impressions": 17,
+   "clicks": 1
+  },
+  {
+   "slug": "cutting-crew",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "cyclo",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "cyndi-lauper",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "d-o-karma",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "da-uzi",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "daft-punk",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dan-auerbach",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "dan-levy",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dance-gavin-dance",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "dani-fern-ndez",
+   "impressions": 79,
+   "clicks": 4
+  },
+  {
+   "slug": "dani-mart-n",
+   "impressions": 18,
+   "clicks": 1
+  },
+  {
+   "slug": "daniel-di-angelo",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "daniela-ara-jo",
+   "impressions": 17,
+   "clicks": 0
+  },
+  {
+   "slug": "daniela-darcourt",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "danna-paola",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "danny-daniel",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "danny-ocean",
+   "impressions": 33,
+   "clicks": 1
+  },
+  {
+   "slug": "dannylux",
+   "impressions": 29,
+   "clicks": 0
+  },
+  {
+   "slug": "darckstar",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "daryl-hall-john-oates",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "david-guetta",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "david-kushner",
+   "impressions": 98,
+   "clicks": 0
+  },
+  {
+   "slug": "de-moi",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dead-infection",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "deborah-de-luca",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "declan-mckenna",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "del-the-funky-homosapien",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "demi-lovato",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "demonios-da-garoa",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "deru",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "destinys-child",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "dfc",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "diana-ross",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "diego-herrera",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "diego-torres",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "digital-base-andy-vibes",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "dilsinho",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "dimitri-vangelis-wyman",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dj-bratti-sc",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "dj-isaac",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "dj-kantik",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dj-vianu",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dmx",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "doblecero",
+   "impressions": 5,
+   "clicks": 1
+  },
+  {
+   "slug": "doja-cat",
+   "impressions": 53,
+   "clicks": 0
+  },
+  {
+   "slug": "dominic-fike",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "don-henley",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "don-mclean",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "don-omar",
+   "impressions": 26,
+   "clicks": 0
+  },
+  {
+   "slug": "donna-summer",
+   "impressions": 31,
+   "clicks": 0
+  },
+  {
+   "slug": "dulce-liquido",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "duo-retama",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dusty-decks",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "dusty-springfield",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ed-maverick",
+   "impressions": 29,
+   "clicks": 0
+  },
+  {
+   "slug": "ed-sheeran",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "eddie-santiago",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "edson-gomes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "edwin-luna-y-la-trakalosa-de-monterrey",
+   "impressions": 50,
+   "clicks": 0
+  },
+  {
+   "slug": "ejo-dalmata",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "el-coyote-y-su-banda-tierra-santa",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "el-mimoso-luis-antonio-l-pez",
+   "impressions": 16,
+   "clicks": 1
+  },
+  {
+   "slug": "el-tita-salsa-urbana",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "eliana-ribeiro",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "elio-roca",
+   "impressions": 3,
+   "clicks": 2
+  },
+  {
+   "slug": "ella-baila-sola",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ellie-goulding",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ellise",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "else",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "elton-john",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "em-beihold",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "emma-watson",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "enhypen",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "enigma",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "enjambre",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "enrique-guzman",
+   "impressions": 54,
+   "clicks": 1
+  },
+  {
+   "slug": "enrique-iglesias",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "epica",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "era",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "eredaze",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "eric-clapton",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "erikka-innes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "erykah-badu",
+   "impressions": 30,
+   "clicks": 0
+  },
+  {
+   "slug": "estela-nu-ez",
+   "impressions": 37,
+   "clicks": 1
+  },
+  {
+   "slug": "esteman",
+   "impressions": 9,
+   "clicks": 2
+  },
+  {
+   "slug": "estopa",
+   "impressions": 23,
+   "clicks": 1
+  },
+  {
+   "slug": "euloria",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "exe-rohit",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "faith-hill",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "farina",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "farruko",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "feid",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "fernandinho",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ferocious",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ferrugem",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "fetty-wap",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "fidel-rueda",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "fifth-harmony",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "filip-nordin",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "filippa-giordano",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "finger-eleven",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "fiona-apple",
+   "impressions": 46,
+   "clicks": 0
+  },
+  {
+   "slug": "fito-paez",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "five-finger-death-punch",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "fka-twigs",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "fleetwood-mac",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "flo-rida",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "floor-jansen",
+   "impressions": 25,
+   "clicks": 0
+  },
+  {
+   "slug": "foo-fighters",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "fr-david",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "francesco-zeta",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "francisca-valenzuela",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "frank-ocean",
+   "impressions": 49,
+   "clicks": 0
+  },
+  {
+   "slug": "frankie-avalon",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "frankie-ruiz",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "frankie-valli",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "franky-style",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "freddie-mercury",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "frenzy",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "friction",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "fuck-on-the-beach",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "fuel",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "fujii-kaze",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "furkan-sert",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "g-ksel",
+   "impressions": 2,
+   "clicks": 2
+  },
+  {
+   "slug": "gabby-barrett",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "gabriel-diniz",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gabriel-guedes-de-almeida",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gabriela-gomes",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "gabriela-rocha",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "galy-galiano",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gangrena-gasosa",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "gary-moore",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "general-degree",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "george-strait",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "georgia-castro",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "gerry-rafferty",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gerson-rufino",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "girl-in-red",
+   "impressions": 5,
+   "clicks": 1
+  },
+  {
+   "slug": "girl-ultra-little-jesus",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "giselli-cristina",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "giulia-be",
+   "impressions": 6,
+   "clicks": 1
+  },
+  {
+   "slug": "gladys-knight-the-pips",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "glee-cast-jonathan-groff",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "glen-campbell",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "gloria-estefan",
+   "impressions": 19,
+   "clicks": 0
+  },
+  {
+   "slug": "gloria-trevi",
+   "impressions": 146,
+   "clicks": 1
+  },
+  {
+   "slug": "god-module",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "gods-hate",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gold-geisha",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "grace-jones",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "gracie-abrams",
+   "impressions": 110,
+   "clicks": 1
+  },
+  {
+   "slug": "greeicy",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "grupo-azteka",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gualberto-castro",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "gustavo-lins",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gustavo-mioto",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "gwen-stefani",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "halestorm",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "halle-bailey",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "halls",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "halsey",
+   "impressions": 36,
+   "clicks": 0
+  },
+  {
+   "slug": "hammerfall",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "hayley-williams",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "head-splitter",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "hector-gachan",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "hector-tito",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "heloisa-rosa",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "hermanos-carrion",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "hermetica",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "hi-profile",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "hidra",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "hikaru-utada",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "hildemaro",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "hillsong-worship",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "him",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "hiroyuki-sawano",
+   "impressions": 10,
+   "clicks": 1
+  },
+  {
+   "slug": "hoobastank",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "horacio-guarany",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "howard-jones",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "hu-xia",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "humberto-gessinger",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "hvdes",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "i-declare-war",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "iann-dior",
+   "impressions": 6,
+   "clicks": 1
+  },
+  {
+   "slug": "ice-cube",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "ice-spice",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "ike-tina-turner",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ikson",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "il-divo",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "il-volo",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "ilytommy",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "imase",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "indila",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "indochine",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "infected-mushroom",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "irm-o-l-zaro",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "isaac-hayes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "isadora-pompeo",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "isan",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ismael-miranda",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "iu",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "ivan-bielsa",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "j-alvarez-sak-luke-dj-valdi",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "j-hope",
+   "impressions": 20,
+   "clicks": 0
+  },
+  {
+   "slug": "j-ssica-augusto",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jack-harlow",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jack-stauber",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "jagwar-twin",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "jairo-vera",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "james-blake",
+   "impressions": 17,
+   "clicks": 0
+  },
+  {
+   "slug": "james-blunt",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "james-brown",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "james-hype",
+   "impressions": 5,
+   "clicks": 1
+  },
+  {
+   "slug": "james-taylor",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jamie-miller",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "janet-jackson",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "janis-joplin",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "jarabe-de-palo",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jason-derulo",
+   "impressions": 29,
+   "clicks": 0
+  },
+  {
+   "slug": "jason-isbell",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jason-mraz",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jd-pantoja",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jeff-buckley",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "jenevieve",
+   "impressions": 9,
+   "clicks": 1
+  },
+  {
+   "slug": "jennifer-lopez",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "jeon-somi",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "jerry-di",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "jerry-lee-lewis",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "jerry-rivera",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jess-glynne",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "jimi-hendrix",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jimmy-eat-world",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jo-o-gilberto",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "joan-jett-the-blackhearts",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "joan-manuel-serrat",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "joan-sebastian",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "joaqu-n-sabina",
+   "impressions": 100,
+   "clicks": 3
+  },
+  {
+   "slug": "joey-montana-sebastian-yatra",
+   "impressions": 21,
+   "clicks": 0
+  },
+  {
+   "slug": "joey-valence-brae",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "john-denver",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "john-legend",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "john-mayer",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "johnnie-taylor",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "johnny-osbourne",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "jonathan-groff",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jorge-ben-jor",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "jorge-drexler",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "jorge-vercillo",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jose-papo-rivera",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "josh-turner",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "josu-bom-de-faixa",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "joy-oladokun",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jozyanne",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "jpegmafia",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "slug": "juan-luis-guerra-440",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "juanes",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "juice-wrld",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "julianno-sosa",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "julio-preciado-y-su-banda-perla-del-paci",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "junior-h",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "justin-bieber",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "justnormal",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "jvke",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "kaleo",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "kankaku-piero",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kanye-west",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "kara-veia",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "kari-jobe",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "kas-st",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kasabian",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kate-bush",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "katy-perry",
+   "impressions": 28,
+   "clicks": 0
+  },
+  {
+   "slug": "kayra",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "kballero-rap",
+   "impressions": 6,
+   "clicks": 1
+  },
+  {
+   "slug": "keane",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kehlani",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "kendrick-lamar",
+   "impressions": 34,
+   "clicks": 1
+  },
+  {
+   "slug": "kendrick-lamar-u2",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "kenia-os",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "kenichi-ebe",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kenny-rogers",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "kenshi-yonezu",
+   "impressions": 104,
+   "clicks": 0
+  },
+  {
+   "slug": "kevin-martes-13",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "kevin-roldan",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "keyblade",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "khaled",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "khantrast",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "kidolitx",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "kim-petras",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kim-walker-smith",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "king-gnu",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "konomi-suzuki",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "slug": "kr-na",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "kranium",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "kristen-bell",
+   "impressions": 17,
+   "clicks": 0
+  },
+  {
+   "slug": "kristin-chenoweth",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "kush-kush",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "kyc-singer-songwriter",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "kylie-minogue",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "la-mosca-tse-tse",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "la-quinta-estacion",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "la-vela-puerca",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lali",
+   "impressions": 6,
+   "clicks": 1
+  },
+  {
+   "slug": "lalion",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "lalo-rodriguez",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "lana-del-rey",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lara-fabian",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "latin-mafia",
+   "impressions": 10,
+   "clicks": 2
+  },
+  {
+   "slug": "laufey",
+   "impressions": 86,
+   "clicks": 0
+  },
+  {
+   "slug": "laura-marling",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lauren-alaina",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "lauren-daigle",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lauren-spencer-smith",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "lauv",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "lcd-soundsystem",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "le-sserafim",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "lea-salonga",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "leah-nobel",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "leandro-borges",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "leda-moreno",
+   "impressions": 5,
+   "clicks": 1
+  },
+  {
+   "slug": "leehi",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "leiva",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "lemon-demon",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "lena-philipsson",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "lenny-kravitz",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "leo-santana",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "leo-sayer",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "leona-lewis",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "leonard-cohen",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "li-yugang",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "libertad-lamarque",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-baby",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-dusty-g",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-kim",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-nas-x",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-peep",
+   "impressions": 38,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-pump",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-tecca",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-tjay",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "lil-uzi-vert",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "lilas-ikuta",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "lime",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "lin-manuel-miranda",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "lionel-richie",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lisa-stansfield",
+   "impressions": 48,
+   "clicks": 1
+  },
+  {
+   "slug": "lit-killah",
+   "impressions": 27,
+   "clicks": 1
+  },
+  {
+   "slug": "little-dragon",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "lofisamurai",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lola-indigo",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "london-grammar",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "lord-huron",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "lorde",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "lordi",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "loreen",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "loren-allred",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "los-bunkers",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "los-enanitos-verdes",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "los-estramboticos",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "los-hermanos-carrion",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "los-rodriguez",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "los-solistas",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "los-vaguens",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "louie-cut",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "louta",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "loving",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "luan-pereira",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "luciano",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "luciano-pereyra",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "lucky-daye",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "luedji-luna",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "luis-aguile",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "luis-alberto-spinetta",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "luis-fonsi",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "lukas-agustinho",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "luke-chiang",
+   "impressions": 5,
+   "clicks": 1
+  },
+  {
+   "slug": "luke-combs",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "lupillo-rivera",
+   "impressions": 33,
+   "clicks": 0
+  },
+  {
+   "slug": "lvaro-de-luna",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "lyde",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "m-tley-cr-e",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mac-demarco",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "mac-miller",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "machine-gun-kelly",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "madison-beer",
+   "impressions": 81,
+   "clicks": 1
+  },
+  {
+   "slug": "maelo-ruiz",
+   "impressions": 29,
+   "clicks": 1
+  },
+  {
+   "slug": "maisie-peters",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "mala-rodr-guez",
+   "impressions": 9,
+   "clicks": 1
+  },
+  {
+   "slug": "maldita-nerea",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "malon",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "maluma",
+   "impressions": 38,
+   "clicks": 0
+  },
+  {
+   "slug": "mamoru-miyano",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "man-with-a-mission",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "manoella-torres",
+   "impressions": 35,
+   "clicks": 0
+  },
+  {
+   "slug": "manolo-mu-oz",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "manuel-carrasco",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "marc-segu",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "marcelo-markes",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "marcianeke",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "marco-antonio-sol-s",
+   "impressions": 126,
+   "clicks": 0
+  },
+  {
+   "slug": "maria-del-sol",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "mariah-angeliq",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "marilyn-manson",
+   "impressions": 20,
+   "clicks": 0
+  },
+  {
+   "slug": "marisa-monte",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "mariya-takeuchi",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "marizu",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "maroon-5",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "marquinhos-gomes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "marry",
+   "impressions": 96,
+   "clicks": 3
+  },
+  {
+   "slug": "marshmello",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "marta-s-nchez",
+   "impressions": 33,
+   "clicks": 0
+  },
+  {
+   "slug": "martin-garrix",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "martinho-da-vila",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mary-costa",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mary-j-blige",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "masayoshi-takanaka",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "matt-maltese",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "matt-redman",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mavado",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "mc-felipe-bolad-o",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "slug": "mc-kevin",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "mc-neguinho-do-kaxeta",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "me7k",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "slug": "mecano",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "megan-moroney",
+   "impressions": 9,
+   "clicks": 1
+  },
+  {
+   "slug": "megan-thee-stallion",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "meghan-trainor",
+   "impressions": 19,
+   "clicks": 0
+  },
+  {
+   "slug": "melanie-martinez",
+   "impressions": 186,
+   "clicks": 0
+  },
+  {
+   "slug": "mer-bal-k",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "mercedes-sosa",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "mhz",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "michael-bubl",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "michael-buble",
+   "impressions": 94,
+   "clicks": 1
+  },
+  {
+   "slug": "michael-crawford",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "michel-el-buen-n",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "michel-sardou",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "mick-jagger",
+   "impressions": 112,
+   "clicks": 1
+  },
+  {
+   "slug": "miguel-bastida",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "miguel-bos",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "mila-harper",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "miley-cyrus",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "milky-chance",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "milton-nascimento",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "mimikry",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "miss-li",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "slug": "mitski",
+   "impressions": 24,
+   "clicks": 0
+  },
+  {
+   "slug": "mo-mandel",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mohican-sun",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "moloko",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "momoiro-clover-z",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mon-laferte",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "monica-naranjo",
+   "impressions": 6,
+   "clicks": 1
+  },
+  {
+   "slug": "morgan-wallen",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "mors-principium-est",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mortician",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mortuary-drape",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "mother-mother",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "moti",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "mtm-isaiah",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "murilo-huff",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "my-chemical-romance",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "myst",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "nacha-pop",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "nacho-vegas",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "nancy-wilson",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "napalm-death",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "narcosis",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "natalia-jim-nez",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "natalie-cole",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "nathy-peluso",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "natos-y-waor",
+   "impressions": 21,
+   "clicks": 1
+  },
+  {
+   "slug": "ne-yo",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "neil-sedaka",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "neil-young",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "nelson-ned",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "nena-daconte",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "nessa-barrett",
+   "impressions": 24,
+   "clicks": 0
+  },
+  {
+   "slug": "newjeans",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "ney-matogrosso",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "nic",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "nick-cave-the-bad-seeds",
+   "impressions": 15,
+   "clicks": 0
+  },
+  {
+   "slug": "nick-kingsley-james-grinder",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "nickelback",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "nicki-minaj",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "nicky-jam",
+   "impressions": 28,
+   "clicks": 0
+  },
+  {
+   "slug": "nico-moreno",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "nico-touches-the-walls",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "nil-moliner",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "norah-jones",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "nordjevel",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "normani",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "novo-amor",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "slug": "nu",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "oasis",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "official-hige-dandism",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "og-keemo",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "oliver-tree",
+   "impressions": 63,
+   "clicks": 2
+  },
+  {
+   "slug": "olivia-newton-john",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "olivia-rodrigo",
+   "impressions": 200,
+   "clicks": 1
+  },
+  {
+   "slug": "olivia-rodrigo-disney",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "omar-apollo",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "one-direction",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "one-ok-rock",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "orange-range",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "osamason",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "otis-redding",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "oval",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "ozuna",
+   "impressions": 50,
+   "clicks": 1
+  },
+  {
+   "slug": "ozuna-danny-ocean",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "pablo-albor-n",
+   "impressions": 12,
+   "clicks": 1
+  },
+  {
+   "slug": "pablo-alboran",
+   "impressions": 31,
+   "clicks": 1
+  },
+  {
+   "slug": "paloma-faith",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "panteon-rococo",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "paolo-plaza",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "papa-roach",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "paquito-guzman",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "parkway-drive",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "partynextdoor",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "passenger",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "patricio-rey-y-sus-redonditos-de-ricota",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "patron",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "paty-cant",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "paul-anka",
+   "impressions": 34,
+   "clicks": 0
+  },
+  {
+   "slug": "paul-cardall",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "paul-mccartney",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "paul-simon",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "paul-young",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "paula-toller",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "paulina-rubio",
+   "impressions": 127,
+   "clicks": 1
+  },
+  {
+   "slug": "peso-pluma",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "petra-espiritu",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "pg",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "pharrell-williams",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "phil-wickham",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "phillip-phillips",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "phillipa-soo",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "phoebe-bridgers",
+   "impressions": 45,
+   "clicks": 1
+  },
+  {
+   "slug": "phuture-noize",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "playboi-carti",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "poets-of-the-fall",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "pol-granch",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "pomme",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "porfi-baloa",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "post-malone",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "presuntos-implicados",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "prince-swanny",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "priscilla-ahn",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "psy",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "purple-disco-machine",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "puscifer",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "q",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "quadro-nuevo",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "queen",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "queen-latifah",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "r-nait",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "r-yksopp",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "r-yksopp-astrid-s",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "rafinha-o-big-love",
+   "impressions": 15,
+   "clicks": 1
+  },
+  {
+   "slug": "ragnbone-man",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "rancid",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "randall",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "randy-crawford",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "randy-travis",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "rascal-flatts",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "rata-blanca",
+   "impressions": 7,
+   "clicks": 2
+  },
+  {
+   "slug": "raulin-rosendo",
+   "impressions": 25,
+   "clicks": 3
+  },
+  {
+   "slug": "rauw-alejandro",
+   "impressions": 20,
+   "clicks": 0
+  },
+  {
+   "slug": "regina-spektor",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "rels-b",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "reo-speedwagon",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "reona",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "rey-ruiz",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ricardo-iorio",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "ricardo-silva",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "ricky-montgomery",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "rik-gaynor",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "riley-green",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "rings-of-saturn",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "rio-branco-bossanova-covers",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "rita-ora",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "ritchie-valens",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "rob-zombie",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "roberto-carlos",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "rod-wave",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "rodrigo-amarante",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "rojin-sharafi",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "romanceplanet",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "ronald-borjas",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "rosa-de-saron",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "rosana",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "rose-nascimento",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "roxette",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "royal-the-serpent",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "royce-da-5-9",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "royce-da-59",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "rpm",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "ruel",
+   "impressions": 17,
+   "clicks": 2
+  },
+  {
+   "slug": "rufus-wainwright",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "sabaton",
+   "impressions": 23,
+   "clicks": 0
+  },
+  {
+   "slug": "sabrina-carpenter",
+   "impressions": 98,
+   "clicks": 0
+  },
+  {
+   "slug": "salsa-kids",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "sam-fender",
+   "impressions": 13,
+   "clicks": 2
+  },
+  {
+   "slug": "sam-paganini",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "sam-smith",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "samantha-barks",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "samb",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "samm-henshaw",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "sammy-hagar",
+   "impressions": 7,
+   "clicks": 1
+  },
+  {
+   "slug": "sandro-cavazza",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "sandy",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "santana",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "sara-bareilles",
+   "impressions": 24,
+   "clicks": 0
+  },
+  {
+   "slug": "sarah-beatriz",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "sarah-connor",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "sarah-cothran",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "sarah-mclachlan",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "satv-music",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "scary-bitches",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "seafret",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "seal",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "sean-paul",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "sebastian-yatra-myke-towers",
+   "impressions": 3,
+   "clicks": 1
+  },
+  {
+   "slug": "seiko-matsuda",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "selena-gomez",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "sergio-vega-el-shaka",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "serum",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "servando-florentino",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "seu-jorge",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "shaila-d-rcal",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "shakira",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "shania-twain",
+   "impressions": 40,
+   "clicks": 0
+  },
+  {
+   "slug": "sharif",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "shastro",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "shawn-mendes",
+   "impressions": 22,
+   "clicks": 0
+  },
+  {
+   "slug": "she-past-away",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "sheryl-crow",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "shiki-theatre-company",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "shiki-tmns-kodama-boy",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "sia",
+   "impressions": 16,
+   "clicks": 0
+  },
+  {
+   "slug": "sielunvihollinen",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "sigma-labrinth",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "silverstein",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "sizzla",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "skaparapid",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "slaughter-to-prevail",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "snap",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "snoop-dogg",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "sol3-mio",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "sophie-ellis-bextor",
+   "impressions": 30,
+   "clicks": 0
+  },
+  {
+   "slug": "sound-rush",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "spandau-ballet",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "spice-girls",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "stella-laura",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "stephen-sanchez",
+   "impressions": 83,
+   "clicks": 1
+  },
+  {
+   "slug": "steve-miller-band",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "steve-petrunak",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "steve-winwood",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "stevie-wonder",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "strawberry-guy",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "street-academics",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "strike",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "stromae",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "sued-silva",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "sufjan-stevens",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "suicidal-tendencies",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "suicide-commando",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "sunmi",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "super-flu",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "taeko-onuki",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "tan-ta",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tananai",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "tankz",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tarja-turunen",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tarkan",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tears-for-fears",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "teide",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "temporex",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tennessee-ernie-ford",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "teyana-taylor",
+   "impressions": 9,
+   "clicks": 1
+  },
+  {
+   "slug": "thalles-roberto",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "the-69-eyes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-all-american-rejects",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "the-beloved",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "the-blaze",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-chainsmokers",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "the-chameleons",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-cheetah-girls",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "the-chemical-brothers",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "the-cranberries",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "the-devil-wears-prada",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-goo-goo-dolls",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "the-growlers",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-kid-laroi",
+   "impressions": 39,
+   "clicks": 2
+  },
+  {
+   "slug": "the-living-tombstone-eurobeat-brony",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "the-lovin-spoonful",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-neighbourhood",
+   "impressions": 11,
+   "clicks": 1
+  },
+  {
+   "slug": "the-notorious-big",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "the-platters",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "the-smiths",
+   "impressions": 8,
+   "clicks": 0
+  },
+  {
+   "slug": "the-zombies",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "therion",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "thousand-foot-krutch",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "three-days-grace",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "tiger-army",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "tim-mcgraw",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "tina-charles",
+   "impressions": 17,
+   "clicks": 0
+  },
+  {
+   "slug": "tini",
+   "impressions": 14,
+   "clicks": 0
+  },
+  {
+   "slug": "tipper",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "tito-allen",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tito-el-bambino",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tito-rojas",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tom-jones",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tom-odell",
+   "impressions": 7,
+   "clicks": 0
+  },
+  {
+   "slug": "tom-petty",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "tommy-lee-sparta",
+   "impressions": 10,
+   "clicks": 1
+  },
+  {
+   "slug": "toni-braxton",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "tony-vega",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "torby-brand",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "trace-adkins",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "tracy-chapman",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "tracy-lawrence",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "tren-loco",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "troye-sivan",
+   "impressions": 29,
+   "clicks": 1
+  },
+  {
+   "slug": "turn",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "tv-girl",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "twenty-one-pilots",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "two-feet",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "underaiki",
+   "impressions": 2,
+   "clicks": 1
+  },
+  {
+   "slug": "usmp-indie-pop",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "vacations",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "vajen-van-den-bosch",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "valent-n-elizalde",
+   "impressions": 36,
+   "clicks": 0
+  },
+  {
+   "slug": "valery-obodzinsky",
+   "impressions": 8,
+   "clicks": 1
+  },
+  {
+   "slug": "van-morrison",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "vance-joy",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "vanesa-mart-n",
+   "impressions": 10,
+   "clicks": 0
+  },
+  {
+   "slug": "vanessa-carlton",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "vashti-bunyan",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "vaundy",
+   "impressions": 6,
+   "clicks": 0
+  },
+  {
+   "slug": "vetusta-morla",
+   "impressions": 15,
+   "clicks": 2
+  },
+  {
+   "slug": "vicente-fern-ndez",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "vini-vici",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "virginia-lopez",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "vitinho-imperador",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "vitor-fernandes",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "viva-suecia",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "vybz-kartel",
+   "impressions": 9,
+   "clicks": 0
+  },
+  {
+   "slug": "walmir-alencar",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "warcry",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "weezer",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "wilbur-soot",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "william-luna",
+   "impressions": 17,
+   "clicks": 1
+  },
+  {
+   "slug": "willie-gonzalez",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "willie-nelson",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "winona-oak",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "wisin-yandel",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "wiz-khalifa",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "wolfgang-amadeus-mozart-alicia-de-larrocha",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "worakls",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "xxxtentacion",
+   "impressions": 12,
+   "clicks": 0
+  },
+  {
+   "slug": "yasmin-santos",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "yiyo-sarante",
+   "impressions": 11,
+   "clicks": 0
+  },
+  {
+   "slug": "yoasobi",
+   "impressions": 13,
+   "clicks": 0
+  },
+  {
+   "slug": "yoh-kamiyama",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "yonca-evcimik",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "young-cister",
+   "impressions": 4,
+   "clicks": 1
+  },
+  {
+   "slug": "yumi-matsutoya",
+   "impressions": 3,
+   "clicks": 0
+  },
+  {
+   "slug": "yuna",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "yung-beef",
+   "impressions": 63,
+   "clicks": 4
+  },
+  {
+   "slug": "yuri-morfessi",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "yusuf-cat-stevens",
+   "impressions": 1,
+   "clicks": 1
+  },
+  {
+   "slug": "yuuri",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "z-vaqueiro",
+   "impressions": 18,
+   "clicks": 0
+  },
+  {
+   "slug": "z-vaqueiro-estilizado",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "zach-bryan",
+   "impressions": 4,
+   "clicks": 0
+  },
+  {
+   "slug": "zackey-force-funk",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "zara-larsson",
+   "impressions": 87,
+   "clicks": 0
+  },
+  {
+   "slug": "zez-di-camargo-luciano",
+   "impressions": 30,
+   "clicks": 2
+  },
+  {
+   "slug": "zezo",
+   "impressions": 5,
+   "clicks": 0
+  },
+  {
+   "slug": "zhenya-shevchenko",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "zoe-wees",
+   "impressions": 8,
+   "clicks": 2
+  },
+  {
+   "slug": "ztao",
+   "impressions": 2,
+   "clicks": 0
+  },
+  {
+   "slug": "zutomayo",
+   "impressions": 12,
+   "clicks": 0
+  }
+ ]
+}
