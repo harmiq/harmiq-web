@@ -152,21 +152,32 @@
     return node;
   }
 
-  function closeBanner() {
+  function closeBanner(restoreFocus) {
     if (bannerEl) bannerEl.remove();
     bannerEl = null;
-    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+    if (
+      restoreFocus !== false &&
+      lastFocus &&
+      lastFocus !== document.body &&
+      lastFocus !== document.documentElement &&
+      document.contains(lastFocus) &&
+      typeof lastFocus.focus === "function"
+    ) {
+      lastFocus.focus();
+    }
     lastFocus = null;
   }
 
-  function openPreferences() {
-    buildBanner(true);
+  function openPreferences(event) {
+    var trigger =
+      event && event.currentTarget ? event.currentTarget : document.activeElement;
+    buildBanner(true, trigger, true);
   }
 
-  function buildBanner(showConfig) {
+  function buildBanner(showConfig, trigger, isPreferences) {
     if (!document.body) return;
-    closeBanner();
-    lastFocus = document.activeElement;
+    closeBanner(false);
+    lastFocus = trigger || document.activeElement;
 
     bannerEl = el("section", "harmiq-consent");
     bannerEl.setAttribute("role", "dialog");
@@ -246,9 +257,35 @@
       showConfig ? "Guardar selección" : "Configurar"
     );
     configBtn.type = "button";
+    var cancelBtn = el(
+      "button",
+      "harmiq-consent__btn harmiq-consent__btn--cancel",
+      "Cancelar"
+    );
+    cancelBtn.type = "button";
+    cancelBtn.hidden = !showConfig;
+
+    function cancelConfig() {
+      // Cancelar/Escape nunca guarda: con elección previa o al reabrir
+      // desde Preferencias se cierra; en la primera visita se vuelve al
+      // banner principal sin registrar ninguna elección.
+      if (choice || isPreferences) {
+        closeBanner();
+        return;
+      }
+      analyticsOpt.input.checked = false;
+      adsOpt.input.checked = false;
+      config.hidden = true;
+      cancelBtn.hidden = true;
+      configBtn.textContent = "Configurar";
+      configBtn.focus();
+    }
+    cancelBtn.addEventListener("click", cancelConfig);
+
     configBtn.addEventListener("click", function () {
       if (config.hidden) {
         config.hidden = false;
+        cancelBtn.hidden = false;
         configBtn.textContent = "Guardar selección";
         analyticsOpt.input.focus();
       } else {
@@ -260,15 +297,22 @@
     actions.appendChild(acceptBtn);
     actions.appendChild(rejectBtn);
     actions.appendChild(configBtn);
+    actions.appendChild(cancelBtn);
     bannerEl.appendChild(actions);
 
     bannerEl.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && choice) closeBanner();
+      if (event.key !== "Escape") return;
+      if (!config.hidden || choice || isPreferences) {
+        event.preventDefault();
+        cancelConfig();
+      }
+      // Primera visita en el banner principal: Escape no acepta ni guarda.
     });
 
     document.body.appendChild(bannerEl);
-    // No robar el foco en la primera visita; sí al abrir preferencias.
-    if (showConfig) acceptBtn.focus();
+    // No robar el foco en la primera visita; al reabrir, foco a la
+    // primera opción, no a Aceptar.
+    if (showConfig) analyticsOpt.input.focus();
   }
 
   function addPreferencesLink() {
@@ -277,7 +321,7 @@
       .forEach(function (node) {
         node.addEventListener("click", function (event) {
           event.preventDefault();
-          openPreferences();
+          openPreferences(event);
         });
       });
 

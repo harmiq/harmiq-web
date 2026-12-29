@@ -43,7 +43,7 @@
 .harmiq-consent__option small { display: block; color: #d8d2ff; margin-top: 0.2rem; }
 .harmiq-consent__actions {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 0.75rem;
 }
 .harmiq-consent__btn {
@@ -58,6 +58,12 @@
   padding: 0.7rem 1rem;
 }
 .harmiq-consent__btn:hover { background: #e9e4ff; }
+.harmiq-consent__btn[hidden] { display: none; }
+.harmiq-consent__btn--cancel {
+  background: transparent;
+  color: #ffffff;
+}
+.harmiq-consent__btn--cancel:hover { background: rgba(255, 255, 255, 0.14); }
 .harmiq-consent__btn:focus-visible,
 .harmiq-consent__footer-btn:focus-visible,
 .harmiq-consent__embed:focus-visible,
