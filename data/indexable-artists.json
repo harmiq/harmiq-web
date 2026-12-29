@@ -1,0 +1,2149 @@
+{
+ "description": "Lista blanca de artistas indexables de Harmiq. Corpus recomendado aprobado por David el 2026-12-29. Las fichas fuera de esta lista pasan a noindex,follow por lotes, pero siguen accesibles desde el buscador interno y el analizador.",
+ "criterion": "Editorial nivel 1/2, o demanda en Search Console >=20 impresiones o >=1 clic.",
+ "source": "Google Search Console, informe Rendimiento sin filtrar exportado el 2026-12-29; datos reales 2026-03-19 a 2026-12-27 (15.331 impresiones / 269 clics en todo el sitio). Sin datos personales: solo slugs y métricas agregadas por URL.",
+ "generated": "2026-12-29",
+ "count": 194,
+ "artists": [
+  {
+   "slug": "abel-pintos",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "adele",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2",
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 59,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "adrian-barba",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 96,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "akon",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "ala-jaza",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 4,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "alan-jackson",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 21,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "alberto-vazquez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 38,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "alec-benjamin",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 28,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "alejandro-sanz",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 38,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "alessia-cara",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 22,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "alicia-keys",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "alvaro-soler",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 20,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "amaral",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 7,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "amy-adams",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "ana-gabriel",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 22,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "angelica-maria",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 20,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "anuel-aa",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 60,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "ariana-grande",
+   "class": "editorial-L1",
+   "reasons": [
+    "editorial-nivel-1"
+   ],
+   "search_console": {
+    "impressions": 4,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "ashe",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 39,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "ashnikko",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 15,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "ava-max",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 25,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "avril-lavigne",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 52,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "bad-bunny",
+   "class": "editorial-L1",
+   "reasons": [
+    "editorial-nivel-1",
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 547,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "bandalos-chinos",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 4,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "bea-miller",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "bebe-rexha",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 36,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "bruce-springsteen",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 33,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "bruno-mars",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "bryan-adams",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 42,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "buffalo-springfield",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "caifanes",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "cardi-b",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 28,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "carola",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "celine-dion",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "charly-garc-a",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 45,
+    "clicks": 3
+   }
+  },
+  {
+   "slug": "cheo-feliciano",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "chuy-lizarraga-y-su-banda-tierra-sinaloe",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 34,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "coldplay",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 44,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "conan-gray",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 27,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "crystal-castles",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 17,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "dani-fern-ndez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 79,
+    "clicks": 4
+   }
+  },
+  {
+   "slug": "dani-mart-n",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 18,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "daniela-darcourt",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "danna-paola",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "danny-ocean",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 33,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "dannylux",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 29,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "darckstar",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "david-kushner",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 98,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "diego-torres",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "dj-isaac",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "doblecero",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 5,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "doja-cat",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 53,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "don-omar",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 26,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "donna-summer",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 31,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "ed-maverick",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 29,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "ed-sheeran",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 16,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "edwin-luna-y-la-trakalosa-de-monterrey",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 50,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "el-mimoso-luis-antonio-l-pez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 16,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "elio-roca",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "elvis-presley",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "emma-watson",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "enrique-guzman",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 54,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "erykah-badu",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 30,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "estela-nu-ez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 37,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "esteman",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 9,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "estopa",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "feid",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "fiona-apple",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 46,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "fito-paez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "floor-jansen",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 25,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "frank-ocean",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 49,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "frankie-ruiz",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "freddie-mercury",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 11,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "g-ksel",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "girl-in-red",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 5,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "giulia-be",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "gloria-trevi",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 146,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "gracie-abrams",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 110,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "halsey",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 36,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "hikaru-utada",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "hiroyuki-sawano",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 10,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "horacio-guarany",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "iann-dior",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "j-alvarez-sak-luke-dj-valdi",
+   "class": "derived",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "j-hope",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 20,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "jagwar-twin",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "james-blunt",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "james-hype",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 5,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "jason-derulo",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 29,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "jenevieve",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 9,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "joaqu-n-sabina",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 100,
+    "clicks": 3
+   }
+  },
+  {
+   "slug": "joey-montana-sebastian-yatra",
+   "class": "derived",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 21,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "johnny-osbourne",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "jpegmafia",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "juan-luis-guerra-440",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "kanye-west",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "katy-perry",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 28,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "kballero-rap",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "kendrick-lamar",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 34,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "kenshi-yonezu",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 104,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "konomi-suzuki",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 4,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "lady-gaga",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "lali",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "latin-mafia",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 10,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "laufey",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 86,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "lauren-alaina",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "leda-moreno",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 5,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "lil-peep",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 38,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "lisa-stansfield",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 48,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "lit-killah",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 27,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "luke-chiang",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 5,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "lupillo-rivera",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 33,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "madison-beer",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 81,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "maelo-ruiz",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 29,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "mala-rodr-guez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 9,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "maldita-nerea",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "maluma",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 38,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "manoella-torres",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 35,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "marcelo-markes",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "marco-antonio-sol-s",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 126,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "mariah-carey",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "marilyn-manson",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 20,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "marry",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 96,
+    "clicks": 3
+   }
+  },
+  {
+   "slug": "marta-s-nchez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 33,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "mavado",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "mc-felipe-bolad-o",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "me7k",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "megan-moroney",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 9,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "megan-thee-stallion",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "melanie-martinez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 186,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "michael-buble",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2",
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 94,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "michel-el-buen-n",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "mick-jagger",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 112,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "miguel-bastida",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "mimikry",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "miss-li",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 4,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "mitski",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 24,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "monica-naranjo",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 6,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "natos-y-waor",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 21,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "nessa-barrett",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 24,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "nicky-jam",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 28,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "nico-moreno",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "novo-amor",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "oliver-tree",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 63,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "olivia-rodrigo",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 200,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "ozuna",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 50,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "pablo-albor-n",
+   "class": "derived",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 12,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "pablo-alboran",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 31,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "paolo-plaza",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "paul-anka",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 34,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "paulina-rubio",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 127,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "phoebe-bridgers",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 45,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "r-nait",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "rafinha-o-big-love",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 15,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "rata-blanca",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 7,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "raulin-rosendo",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 25,
+    "clicks": 3
+   }
+  },
+  {
+   "slug": "rauw-alejandro",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 20,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "rihanna",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "romanceplanet",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "ruel",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 17,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "sabaton",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 23,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "sabrina-carpenter",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 98,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "sam-fender",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 13,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "sammy-hagar",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 7,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "sara-bareilles",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 24,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "sebastian-yatra-myke-towers",
+   "class": "derived",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 3,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "sergio-vega-el-shaka",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "shakira",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "shania-twain",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 40,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "shawn-mendes",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 22,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "slaughter-to-prevail",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "sophie-ellis-bextor",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 30,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "stephen-sanchez",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 83,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "suicide-commando",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "taylor-swift",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "teyana-taylor",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 9,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "the-cheetah-girls",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "the-kid-laroi",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 39,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "the-neighbourhood",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 11,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "tommy-lee-sparta",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 10,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "troye-sivan",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 29,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "underaiki",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 2,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "valent-n-elizalde",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 36,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "valery-obodzinsky",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "vetusta-morla",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 15,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "whitney-houston",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ]
+  },
+  {
+   "slug": "william-luna",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 17,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "young-cister",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 4,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "yung-beef",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 63,
+    "clicks": 4
+   }
+  },
+  {
+   "slug": "yuri-morfessi",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "yusuf-cat-stevens",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 1,
+    "clicks": 1
+   }
+  },
+  {
+   "slug": "zara-larsson",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones"
+   ],
+   "search_console": {
+    "impressions": 87,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "zez-di-camargo-luciano",
+   "class": "directory",
+   "reasons": [
+    "search-console>=20-impresiones",
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 30,
+    "clicks": 2
+   }
+  },
+  {
+   "slug": "zoe-wees",
+   "class": "directory",
+   "reasons": [
+    "search-console>=1-clic"
+   ],
+   "search_console": {
+    "impressions": 8,
+    "clicks": 2
+   }
+  }
+ ]
+}
