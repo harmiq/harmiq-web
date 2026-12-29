@@ -7,9 +7,10 @@
  "artists": [
   {
    "slug": "abel-pintos",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 6,
@@ -154,9 +155,10 @@
   },
   {
    "slug": "amy-adams",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
@@ -543,9 +545,10 @@
   },
   {
    "slug": "danna-paola",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
@@ -826,9 +829,10 @@
   },
   {
    "slug": "fito-paez",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
@@ -904,9 +908,10 @@
   },
   {
    "slug": "giulia-be",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 6,
@@ -972,9 +977,10 @@
   },
   {
    "slug": "horacio-guarany",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
@@ -983,9 +989,10 @@
   },
   {
    "slug": "iann-dior",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 6,
@@ -1949,9 +1956,10 @@
   },
   {
    "slug": "sammy-hagar",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 7,
@@ -1982,9 +1990,10 @@
   },
   {
    "slug": "sergio-vega-el-shaka",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
@@ -2183,9 +2192,10 @@
   },
   {
    "slug": "valery-obodzinsky",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
-    "search-console>=1-clic"
+    "search-console>=1-clic",
+    "editorial-nivel-2"
    ],
    "search_console": {
     "impressions": 8,
