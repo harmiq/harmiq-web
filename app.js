@@ -52,13 +52,9 @@ function getPremiumHeaderHTML() {
                 <li><a href="/tipo-de-voz/tenor/" style="color:#1DB954; font-weight:700; font-size:0.85rem; text-decoration:none; padding:0.4rem 0.8rem; border-radius:10px; background:rgba(29,185,84,0.1)">Tenor</a></li>
                 <li><a href="/artistas/" style="color:#A5B4FC; font-weight:700; font-size:0.85rem; text-decoration:none; padding:0.4rem 0.8rem; border-radius:10px; background:rgba(124,77,255,0.1)">Artistas</a></li>
                 <li><a href="/modul-catala" style="color:#FCDD09; font-weight:700; font-size:0.85rem; text-decoration:none; padding:0.4rem 0.8rem; border-radius:10px; background:rgba(252,221,9,0.1)">🏴 Català</a></li>
-                <li><a href="/comunidad" style="color:#FF9900; font-weight:700; font-size:0.85rem; text-decoration:none; padding:0.4rem 1.2rem; border-radius:10px; background:rgba(255,153,0,0.1); border:1px solid rgba(255,153,0,0.2)">Comunidad</a></li>
             </ul>
         </div>
-    </nav>
-    <div style="background:linear-gradient(90deg,#7C4DFF,#FF4FA3); color:#fff; text-align:center; padding:0.4rem; font-size:0.75rem; font-weight:700; letter-spacing:0.5px">
-        🏆 CONCURSO DE KARAOKE EN MADRID · PRÓXIMO VIERNES · <a href="/comunidad" style="color:#fff; text-decoration:underline">MÁS INFO</a>
-    </div>`;
+    </nav>`;
 }
 
 function getPremiumFooterHTML() {
@@ -67,7 +63,7 @@ function getPremiumFooterHTML() {
         <div style="max-width:800px; margin:0 auto; margin-bottom:2.5rem; color:#6B7280; font-size:0.8rem; line-height:1.6">
             <p><strong>Aviso Legal y Transparencia:</strong> Harmiq es una plataforma de análisis vocal y recomendación. No gestionamos pagos directos; todas las transacciones de cursos (Udemy) y equipamiento (Amazon) se realizan de forma segura en sus respectivas plataformas oficiales.</p>
         </div>
-        <p style="color:#9CA3AF; font-size:0.85rem">© 2026 Harmiq · Inteligencia Artificial Vocal · <a href="/politica-privacidad.html" style="color:#7C4DFF; text-decoration:none">Privacidad</a> · <a href="/terminos.html" style="color:#7C4DFF; text-decoration:none">Términos</a></p>
+        <p style="color:#9CA3AF; font-size:0.85rem">© 2026 Harmiq · Inteligencia Artificial Vocal · <a href="/sobre/" style="color:#7C4DFF; text-decoration:none">Sobre</a> · <a href="/metodologia/" style="color:#7C4DFF; text-decoration:none">Metodología</a> · <a href="/contacto/" style="color:#7C4DFF; text-decoration:none">Contacto</a> · <a href="/politica-privacidad/" style="color:#7C4DFF; text-decoration:none">Privacidad</a> · <a href="/cookies/" style="color:#7C4DFF; text-decoration:none">Cookies</a> · <a href="/terminos/" style="color:#7C4DFF; text-decoration:none">Términos</a></p>
     </footer>`;
 }
 
@@ -870,20 +866,20 @@ function injectUI() {
           </div>
 
           <!-- BOTÓN GRABAR / DETENER -->
-          <button class="hm-btn" id="record-btn" style="min-width:280px; font-size:1.1rem; padding:1.2rem; display:flex; align-items:center; justify-content:center; gap:10px">
+          <button class="hm-btn" id="record-btn" style="min-width:min(280px,100%);max-width:100%; font-size:1.1rem; padding:1.2rem; display:flex; align-items:center; justify-content:center; gap:10px">
             <span id="_mic_bullet" style="display:none; width:12px; height:12px; background:#ff4757; border-radius:50%; animation:pulse-red 1s infinite"></span>
             <span id="btn-record-text">Pulsar para Grabar</span>
           </button>
 
           <!-- BOTÓN ANALIZAR (Visible tras grabación o subida) -->
-          <button id="analyze-btn" class="hm-btn" style="min-width:300px; font-size:1.2rem; padding:1.4rem; display:none; background:linear-gradient(135deg, #FF4FA3, #7C4DFF); border:none; box-shadow:0 10px 30px rgba(124,77,255,0.4); border-radius:100px; color:#fff; font-weight:900; cursor:pointer" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+          <button id="analyze-btn" class="hm-btn" style="min-width:min(300px,100%);max-width:100%; font-size:1.2rem; padding:1.4rem; display:none; background:linear-gradient(135deg, #FF4FA3, #7C4DFF); border:none; box-shadow:0 10px 30px rgba(124,77,255,0.4); border-radius:100px; color:#fff; font-weight:900; cursor:pointer" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
             🚀 ANALIZAR MI VOZ AHORA
           </button>
 
           <div style="color:var(--m); font-size:0.9rem; margin:0.4rem 0" id="_or_el">o también</div>
 
           <!-- BOTÓN SUBIR ARCHIVO -->
-          <button id="_upload_btn_trigger" style="background:transparent; border:1px solid var(--glass-border); color:var(--t); padding:0.8rem 2rem; border-radius:100px; font-weight:700; cursor:pointer; transition:0.3s; min-width:240px" onmouseover="this.style.borderColor='var(--p)'" onmouseout="this.style.borderColor='var(--glass-border)'">
+          <button id="_upload_btn_trigger" style="background:transparent; border:1px solid var(--glass-border); color:var(--t); padding:0.8rem 2rem; border-radius:100px; font-weight:700; cursor:pointer; transition:0.3s; min-width:min(240px,100%);max-width:100%" onmouseover="this.style.borderColor='var(--p)'" onmouseout="this.style.borderColor='var(--glass-border)'">
             📁 <span id="_upload_btn_el">Subir archivo de audio</span>
           </button>
         </div>
@@ -902,7 +898,6 @@ function injectUI() {
         </div>
 
         <div id="_file_name" style="margin-top:1rem; font-weight:800; color:var(--p); font-size:1.1rem"></div>
-        <div style="font-size:0.6rem; color:rgba(255,255,255,0.1); margin-top:2rem">Build v${APP_VERSION}</div>
       </div>
       
       <input type="file" id="_file_inp" accept="audio/*" style="display:none">
@@ -1467,7 +1462,7 @@ function getEventsModuleHTML(city = "España") {
             </div>
             <div style="font-weight:800; font-size:.85rem; margin-bottom:.3rem">Open Mic Virtual (Vía Discord)</div>
             <div style="display:flex; gap:.6rem; margin-top:.6rem">
-              <a href="/comunidad" style="font-size:.65rem; color:#A5B4FC; text-decoration:none; font-weight:700">💬 Ver Foro</a>
+              <a href="/karaoke-eventos.html" style="font-size:.65rem; color:#A5B4FC; text-decoration:none; font-weight:700">Ver eventos</a>
             </div>
           </div>
         </div>
@@ -3380,9 +3375,9 @@ function renderVozPage(slug) {
     <a href="/tipo-de-voz/mezzosoprano/">Mezzo</a>
     <a href="/tipo-de-voz/contralto/">Contralto</a>
     <a href="/tipo-de-voz/bajo/">Bajo</a>
-    <a href="/comunidad" style="color:#FF5E5B; font-weight:700">Comunidad</a>
+    <a href="/contacto/">Contacto y correcciones</a>
   </div>
-  <p>© 2026 Harmiq · Análisis vocal con IA · <a href="mailto:info@harmiq.app">info@harmiq.app</a> · <a href="/politica-privacidad.html">Privacidad</a></p>
+  <p>© 2026 Harmiq · Análisis vocal con IA · <a href="mailto:info@harmiq.app">info@harmiq.app</a> · <a href="/politica-privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a> · <a href="/terminos/">Términos</a></p>
 </footer>
 
 <script>
@@ -3621,7 +3616,7 @@ function loadComunidadPage() {
 function openPublishPopup() {
     const url = prompt("Pega aquí el enlace de tu karaoke (YouTube or TikTok):");
     if (url) {
-        alert("¡Recibido! Tu karaoke será revisado y publicado en la comunidad pronto. Gracias por compartir.");
+        alert("La publicación automática no está disponible. Si quieres proponer un enlace, escríbenos desde la página de contacto; no se publicará automáticamente.");
         console.log("Karaoke link submitted:", url);
     }
 }
@@ -3705,8 +3700,7 @@ function handleRoute() {
   }
 
   if (path === "/" || path === "/index.html") {
-    renderDisqus("home");
-    return false; // Permitir que siga la carga normal de la home (recuperar resultados, etc)
+    return false; // Home sin Disqus automático: menos terceros y sin comunidad fantasma
   }
 
   return false;
@@ -3843,7 +3837,7 @@ function showCookieBanner() {
   if (document.getElementById("_cookie_banner")) return;
   const b=document.createElement("div");b.id="_cookie_banner";
   b.style.cssText="position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#0f0c1f;border-top:1px solid rgba(124,77,255,.4);padding:.8rem 1.4rem;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-family:'Nunito',sans-serif;";
-  b.innerHTML=`<p style="flex:1;min-width:220px;font-size:.76rem;color:#D1D5DB;margin:0">🍪 Usamos localStorage solo para tus preferencias. Tu audio <strong style="color:#06D6A0">no se almacena</strong>. <a href="/politica-privacidad" style="color:#A5B4FC">Privacidad</a></p><button id="_ca" style="background:linear-gradient(135deg,#7C4DFF,#FF4FA3);color:#fff;border:none;padding:.45rem 1rem;border-radius:8px;font-weight:700;font-size:.78rem;cursor:pointer;font-family:'Nunito',sans-serif">✓ Entendido</button>`;
+  b.innerHTML=`<p style="flex:1;min-width:220px;font-size:.76rem;color:#D1D5DB;margin:0">🍪 Usamos almacenamiento local y servicios de terceros descritos en <a href="/cookies/" style="color:#A5B4FC">Cookies</a> y <a href="/politica-privacidad/" style="color:#A5B4FC">Privacidad</a>. Revisa el tratamiento del audio antes de analizar.</p><button id="_ca" style="background:linear-gradient(135deg,#7C4DFF,#FF4FA3);color:#fff;border:none;padding:.45rem 1rem;border-radius:8px;font-weight:700;font-size:.78rem;cursor:pointer;font-family:'Nunito',sans-serif">✓ Entendido</button>`;
   document.body.appendChild(b);
   document.getElementById("_ca").onclick=()=>{localStorage.setItem("harmiq_consent","1");b.style.opacity="0";setTimeout(()=>b.remove(),300);};
 }
@@ -4007,7 +4001,7 @@ window.addEventListener("DOMContentLoaded", () => {
     const compareSlug = urlParams.get('compare');
     if (compareSlug) {
       const parts = compareSlug.split('-');
-      const artistName = parts.map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+      const artistName = escHtml(parts.map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
       const heroH1 = document.querySelector('main.hero h1');
       const heroP = document.querySelector('main.hero p');
       
@@ -4015,7 +4009,7 @@ window.addEventListener("DOMContentLoaded", () => {
         heroH1.innerHTML = `🎤 Comparando tu voz con <span class="grad">${artistName}</span>`;
       }
       if (heroP) {
-        heroP.innerHTML = `Nuestra Inteligencia Artificial está lista para escuchar tu voz y calcular tu porcentaje de similitud acústica exacto con ${artistName}. ¡Canta 10 segundos!`;
+        heroP.innerHTML = `Nuestra Inteligencia Artificial está lista para escuchar tu voz y estimar una similitud vocal orientativa con ${artistName}. ¡Canta 10 segundos!`;
         heroP.style.color = "#c4b5fd";
         heroP.style.fontWeight = "600";
       }

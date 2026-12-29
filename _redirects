@@ -66,3 +66,18 @@
 /artistas/artista-especial-238/  410
 /artistas/artista-especial-239  410
 /artistas/artista-especial-239/  410
+
+# PR1 confianza/navegación: rutas canónicas y placeholder sin editar miles de fichas.
+/assets/img/vocal_placeholder.webp   /assets/img/vocal_placeholder.svg   302
+/artistas/rosal-a   /artistas/rosalia/   301
+/artistas/rosal-a/   /artistas/rosalia/   301
+/politica-privacidad.html   /politica-privacidad/   301
+/terminos.html   /terminos/   301
+/tipos-de-voz.html   /tipos-de-voz/   301
+/sobre   /sobre/   301
+/metodologia   /metodologia/   301
+/contacto   /contacto/   301
+/cookies   /cookies/   301
+/terminos   /terminos/   301
+/artistas/beyonc   /artistas/beyonce/   301
+/artistas/beyonc/   /artistas/beyonce/   301
