@@ -262,8 +262,10 @@ function renderKaraokeVideos() {
             : `https://www.youtube.com/watch?v=${v.id}`;
         return `
         <div class="card" style="padding:0; overflow:hidden; background:var(--card); border:1px solid rgba(255,255,255,0.08)">
-            <div style="position:relative; aspect-ratio:16/9; background:#111; cursor:pointer"
-                 onclick="(function(el){el.style.position='relative';el.innerHTML='<iframe src=\'${embedSrc}\' title=\'Karaoke (YouTube)\' frameborder=\'0\' allow=\'autoplay;encrypted-media;fullscreen\' allowfullscreen style=\'position:absolute;top:0;left:0;width:100%;height:100%;border:none\'></iframe>'})(this)">
+            <div class="karaoke-video-thumb" role="button" tabindex="0"
+                 aria-label="Reproducir ${v.name} en YouTube"
+                 data-embed-src="${embedSrc}"
+                 style="position:relative; aspect-ratio:16/9; background:#111; cursor:pointer">
                 <img src="https://img.youtube.com/vi/${thumbId}/mqdefault.jpg"
                     class="karaoke-thumbnail" style="width:100%; height:100%; object-fit:cover; opacity:0.85; position:absolute; inset:0"
                     alt="${v.name}"
@@ -282,6 +284,28 @@ function renderKaraokeVideos() {
             </div>
         </div>
     `}).join('');
+
+    // Click-to-load: el iframe de youtube-nocookie solo se crea tras el clic
+    // (funciona también con las cookies rechazadas; no depende del consentimiento).
+    // Sin onclick inline: las comillas escapadas dentro del template literal
+    // generaban un handler con SyntaxError y el clic no hacía nada.
+    grid.querySelectorAll('.karaoke-video-thumb').forEach(el => {
+        const loadVideo = () => {
+            if (el.dataset.loaded) return;
+            el.dataset.loaded = '1';
+            const iframe = document.createElement('iframe');
+            iframe.src = el.dataset.embedSrc;
+            iframe.title = 'Karaoke (YouTube)';
+            iframe.setAttribute('allow', 'autoplay; encrypted-media; fullscreen');
+            iframe.allowFullscreen = true;
+            iframe.style.cssText = 'position:absolute;top:0;left:0;width:100%;height:100%;border:none';
+            el.replaceChildren(iframe);
+        };
+        el.addEventListener('click', loadVideo);
+        el.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); loadVideo(); }
+        });
+    });
 }
 
 // Renderizado de noticias/eventos

@@ -31,3 +31,21 @@ Método: lectura de producción (harmiq.app) página a página, inspección del 
 ## Verificación pendiente tras fusionar
 
 En producción: abrir `/karaoke-eventos`, pulsar una miniatura y comprobar que el vídeo reproduce dentro de la página; probar «localizar ciudad»; abrir `/modul-catala` desde la home (SPA) y en directo, comprobar tarjetas, buscador y clic en los dos vídeos de karaoke; confirmar que solo aparece un banner de consentimiento.
+
+## Corrección posterior: clic en miniaturas de karaoke (verificación interactiva)
+
+La verificación interactiva en producción tras fusionar el PR #25 confirmó que el
+Mòdul Català reproduce YouTube tras rechazar cookies con un solo banner, pero en
+`/karaoke-eventos` el clic en las miniaturas no creaba el iframe.
+
+Causa raíz: el `onclick` inline se generaba dentro de un template literal con
+comillas simples escapadas (`\'`). En un template literal `\'` se evalúa como `'`,
+así que el handler generado quedaba con la cadena `innerHTML` cerrada antes de la
+URL del embed (`'<iframe src='https://...'`), un `SyntaxError` al pulsar: el clic
+no hacía nada. No era la CSP (ya arreglada en el PR #25), ni el consentimiento,
+ni el Worker desconectado.
+
+Arreglo: miniaturas con `data-embed-src` y `addEventListener` (clic y Enter/Espacio,
+`role="button"`), creando el iframe de `youtube-nocookie` por DOM solo tras el clic.
+Se mantiene el click-to-load, funciona con las cookies rechazadas y el enlace
+externo «Ver en YouTube» queda intacto.
