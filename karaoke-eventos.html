@@ -243,13 +243,16 @@ function renderKaraokeVideos() {
     const grid = document.getElementById('_online_karaoke_grid');
     if(!grid) return;
 
+    // IDs auditados vía oEmbed de YouTube (2026-12-29): título real = tarjeta.
+    // Flowers: el karaoke al piano localizado no permite embed (oEmbed 401),
+    // así que se enlaza el vídeo oficial y la tarjeta lo dice honestamente.
     const videos = [
-        {id:"ZbZSe6N_BXs", name:"Karaoke: Flowers", desc:"Miley Cyrus · Control de aire y afinación.", color:"#FF4FA3"},
-        {id:"5oTfrFin0WQ", name:"Karaoke en Català", desc:"La millor selecció de música en català.", color:"#CE1126"},
-        {id:"bo_efYhYU2A", name:"Karaoke: Shallow", desc:"Lady Gaga & Bradley Cooper · Dueto potente.", color:"#7C4DFF"},
-        {id:"lp-EO5I60KA", name:"Karaoke: Someone Like You", desc:"Adele · Gestión emocional y proyección.", color:"#FF8C00"},
-        {id:"RBumgq5yVrA", name:"Karaoke: Bohemian Rhapsody", desc:"Queen · El reto vocal definitivo.", color:"#00D1FF"},
-        {id:"yOAgv7vU-6Q", list:"PLOwMvBWGjS52zQ_6rSH0sGupma2-Txj0f", thumbId:"yOAgv7vU-6Q", name:"Éxitos de Oro", desc:"Lista épica de grandes éxitos de todas las épocas.", color:"#FFD700", textColor:"#000"}
+        {id:"G7KNmW9a75Y", name:"Flowers (vídeo oficial)", desc:"Miley Cyrus · Vídeo oficial para practicar aire y afinación.", color:"#FF4FA3"},
+        {id:"5oTfrFin0WQ", name:"Karaoke en Català", desc:"Buhos · Actitud (karaoke en català).", color:"#CE1126"},
+        {id:"smu-0V7E7wI", name:"Karaoke: Shallow", desc:"Lady Gaga & Bradley Cooper · Dueto potente.", color:"#7C4DFF"},
+        {id:"8RygjKl4oDk", name:"Karaoke: Someone Like You", desc:"Adele · Karaoke con letra, sin voz.", color:"#FF8C00"},
+        {id:"tetgyyPOO8s", name:"Karaoke: Bohemian Rhapsody", desc:"Queen · El reto vocal definitivo.", color:"#00D1FF"},
+        {id:"aAqlY_ds514", list:"PLOwMvBWGjS52zQ_6rSH0sGupma2-Txj0f", thumbId:"aAqlY_ds514", name:"Karaokes de Rosalía", desc:"Lista de karaokes de Rosalía (empieza con Malamente).", color:"#FFD700", textColor:"#000"}
     ];
 
     grid.innerHTML = videos.map(v => {
