@@ -18,10 +18,12 @@
 // Lotes:
 // - "derived-unresolved" (lote 1, PR #8): derivadas/compuestas y sin resolver
 //   fuera de la lista blanca (2.743 fichas).
-// - "directory-no-performance" (lote 2): fichas de directorio SIN fila en
-//   Rendimiento y fuera de la lista blanca (8.225 fichas). Las 769 de
-//   directorio con fila pero fuera de la lista blanca son el lote 3 y este
-//   lote no las toca.
+// - "directory-no-performance" (lote 2, PR #13): fichas de directorio SIN
+//   fila en Rendimiento y fuera de la lista blanca (8.225 fichas).
+// - "directory-performance" (lote 3): fichas de directorio CON fila en
+//   Rendimiento pero fuera de la lista blanca (769 fichas con impresiones
+//   sin clics ni umbral). Tras el lote 3 solo quedan indexables las 195
+//   fichas de la lista blanca; total noindex 11.737 de 11.932.
 //
 // En ambos casos se inserta <meta name="robots" content="noindex,follow">.
 // Las fichas siguen accesibles desde el buscador interno y el analizador;
@@ -99,7 +101,7 @@ export function classifySlug(slug, { directory, editorial, html }) {
   return 'unresolved';
 }
 
-export const BATCHES = ['derived-unresolved', 'directory-no-performance'];
+export const BATCHES = ['derived-unresolved', 'directory-no-performance', 'directory-performance'];
 
 // Objetivo de un lote: nunca una ficha de la lista blanca. En el lote 2,
 // además, nunca una ficha con fila en Rendimiento (esas 769 de directorio
@@ -109,6 +111,7 @@ export function isBatchTarget(batch, cls, slug, { keep, performance }) {
   if (keep.has(slug)) return false;
   if (batch === 'derived-unresolved') return cls === 'derived' || cls === 'unresolved';
   if (batch === 'directory-no-performance') return cls === 'directory' && !performance.has(slug);
+  if (batch === 'directory-performance') return cls === 'directory' && performance.has(slug);
   return false;
 }
 
@@ -127,7 +130,7 @@ function main() {
   const whitelist = JSON.parse(readFileSync(wlArg >= 0 ? args[wlArg + 1] : join(root, 'data/indexable-artists.json'), 'utf8'));
   const keep = new Set(whitelist.artists.map((a) => a.slug));
   let performance = new Set();
-  if (batch === 'directory-no-performance') {
+  if (batch.startsWith('directory-')) {
     const perfArg = args.indexOf('--performance');
     const perfData = JSON.parse(readFileSync(
       perfArg >= 0 ? args[perfArg + 1] : join(root, 'data/search-console-performance-artists.json'), 'utf8'));
