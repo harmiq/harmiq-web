@@ -488,6 +488,8 @@ function rebuildEraFilter() {
 // 2. GEOLOCALIZACIÓN (IP-based, sin permiso del navegador)
 // ═══════════════════════════════════════════════════════════════════════════════
 async function detectCountry() {
+  // PR2: sin consentimiento de analítica no se consulta la IP a terceros.
+  if (!(window.HarmiqConsent && window.HarmiqConsent.hasAnalytics())) { userCountry = "ES"; return; }
   try {
     const controller = new AbortController();
     const tId = setTimeout(() => controller.abort(), 2000); // 2s timeout is enough for UX
@@ -3622,22 +3624,29 @@ function openPublishPopup() {
 }
 
 function renderDisqus(identifier) {
-  // Configuración global de Disqus
-  window.disqus_config = function () {
-    this.page.url = (identifier === "home") ? "https://harmiq.app" : window.location.href;
-    this.page.identifier = identifier;
+  const thread = document.getElementById("disqus_thread");
+  if (!thread) return;
+  // PR2: Disqus es un tercero; solo se carga si la persona lo pide.
+  thread.innerHTML = "";
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "harmiq-consent__embed";
+  btn.textContent = "Cargar comentarios de Disqus. Al pulsarlo, Disqus recibirá tu IP y podrá usar cookies según su política.";
+  btn.onclick = () => {
+    window.disqus_config = function () {
+      this.page.url = (identifier === "home") ? "https://harmiq.app" : window.location.href;
+      this.page.identifier = identifier;
+    };
+    const old = document.getElementById("disqus-embed-script");
+    if (old) old.remove();
+    const d = document, sc = d.createElement("script");
+    sc.id = "disqus-embed-script";
+    sc.src = "https://harmiq.disqus.com/embed.js";
+    sc.setAttribute("data-timestamp", +new Date());
+    (d.head || d.body).appendChild(sc);
+    btn.remove();
   };
-  
-  const old = document.getElementById("disqus-embed-script");
-  if (old) old.remove();
-
-  (function() { // Snippet estándar proporcionado por el usuario
-    const d = document, s = d.createElement('script');
-    s.id = "disqus-embed-script";
-    s.src = 'https://harmiq.disqus.com/embed.js';
-    s.setAttribute('data-timestamp', +new Date());
-    (d.head || d.body).appendChild(s);
-  })();
+  thread.appendChild(btn);
 }
 
 // ── Router SPA ─────────────────────────────────────────────────────────────────
@@ -3825,27 +3834,11 @@ async function loadDB() {
 // 14. INIT
 // ═══════════════════════════════════════════════════════════════════════════════
 
-// Función para despertar el backend de manera asíncrona
-async function wakeUpBackend() {
-  try {
-    fetch(HF_API_URL + "/").catch(() => {});
-  } catch (e) {}
-}
-
-function showCookieBanner() {
-  if (localStorage.getItem("harmiq_consent")==="1") return;
-  if (document.getElementById("_cookie_banner")) return;
-  const b=document.createElement("div");b.id="_cookie_banner";
-  b.style.cssText="position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#0f0c1f;border-top:1px solid rgba(124,77,255,.4);padding:.8rem 1.4rem;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-family:'Nunito',sans-serif;";
-  b.innerHTML=`<p style="flex:1;min-width:220px;font-size:.76rem;color:#D1D5DB;margin:0">🍪 Usamos almacenamiento local y servicios de terceros descritos en <a href="/cookies/" style="color:#A5B4FC">Cookies</a> y <a href="/politica-privacidad/" style="color:#A5B4FC">Privacidad</a>. Revisa el tratamiento del audio antes de analizar.</p><button id="_ca" style="background:linear-gradient(135deg,#7C4DFF,#FF4FA3);color:#fff;border:none;padding:.45rem 1rem;border-radius:8px;font-weight:700;font-size:.78rem;cursor:pointer;font-family:'Nunito',sans-serif">✓ Entendido</button>`;
-  document.body.appendChild(b);
-  document.getElementById("_ca").onclick=()=>{localStorage.setItem("harmiq_consent","1");b.style.opacity="0";setTimeout(()=>b.remove(),300);};
-}
+// PR2: el consentimiento lo gestiona /assets/js/consent.js y el backend
+// de Hugging Face solo se contacta cuando la persona analiza audio.
 
 document.addEventListener("DOMContentLoaded", async () => {
   inicializarSEO();
-  showCookieBanner();
-  wakeUpBackend(); // Despierta el Hugging Face Space si está en sleep mode
 
   // Idioma
   const saved   = localStorage.getItem("harmiq_lang");
