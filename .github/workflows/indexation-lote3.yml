@@ -1,0 +1,176 @@
+name: Indexación lote 3 (one-shot)
+
+# Workflow de un solo uso para aplicar el lote 3 de indexación
+# (769 fichas de directorio con fila en Search Console Rendimiento pero
+# fuera de la lista blanca de 195) y verificar el sitemap curado de
+# 227 URL. El runner ejecuta scripts/apply-indexation.mjs sobre el
+# checkout completo y commitea el resultado con GITHUB_TOKEN.
+#
+# Salvaguardas:
+# - Solo se dispara en esta rama y solo si cambian el workflow, el script
+#   o los datos de indexación. El commit del bot solo toca fichas
+#   (artistas/*/index.html), así que no se redispara; además, los pushes
+#   con GITHUB_TOKEN no generan nuevos runs de Actions.
+# - Verifica conteos exactos antes y después, y que el diff sea solo la
+#   inserción de la meta robots. Si algo no cuadra, falla sin commitear.
+# - Se borra a sí mismo en el mismo commit del bot: no queda ningún
+#   workflow con permiso de escritura en el repo tras fusionar el PR.
+# - Repo público: los minutos de Actions no tienen coste.
+
+on:
+  push:
+    branches:
+      - seo/indexacion-lote3-directorio-con-impresiones
+    paths:
+      - .github/workflows/indexation-lote3.yml
+      - scripts/apply-indexation.mjs
+      - scripts/apply-indexation.test.mjs
+      - data/indexable-artists.json
+      - data/search-console-performance-artists.json
+      - sitemap.xml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indexation-lote3
+  cancel-in-progress: false
+
+jobs:
+  apply-lote3:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout de la rama del lote 3
+        uses: actions/checkout@v4
+        with:
+          ref: seo/indexacion-lote3-directorio-con-impresiones
+          fetch-depth: 1
+
+      - name: Tests del script de indexación
+        run: node --test scripts/apply-indexation.test.mjs
+
+      - name: Dry-run y conteos exactos previos
+        run: |
+          node scripts/apply-indexation.mjs --batch directory-performance > /tmp/lote3-dry.json
+          cat /tmp/lote3-dry.json
+          node <<'NODE'
+          const fs = require('fs');
+          const assert = require('assert');
+          const r = JSON.parse(fs.readFileSync('/tmp/lote3-dry.json', 'utf8'));
+          assert.equal(r.physical, 11932, 'fichas físicas');
+          assert.equal(r.counts.directory, 9168, 'directorio');
+          assert.equal(r.whitelist, 195, 'lista blanca (con Beyoncé, PR #12)');
+          assert.equal(r.performance, 970, 'filas Rendimiento');
+          assert.equal(r.targets, 769, 'objetivos lote 3');
+          assert.equal(r.wouldChange + r.alreadyOk, 769, 'objetivos por cambiar + ya ok');
+          assert.ok([10968, 11737].includes(r.noindexBefore), 'noindex previo: lotes 1+2 o 1+2+3');
+          assert.equal(r.protectedDirectoryWithPerformance, 769, 'directorio con Rendimiento fuera de lista blanca');
+          assert.deepEqual(r.problems, [], 'sin problemas');
+          NODE
+
+      - name: Aplicar lote 3
+        run: |
+          node scripts/apply-indexation.mjs --batch directory-performance --apply > /tmp/lote3-apply.json
+          cat /tmp/lote3-apply.json
+          node <<'NODE'
+          const fs = require('fs');
+          const assert = require('assert');
+          const dry = JSON.parse(fs.readFileSync('/tmp/lote3-dry.json', 'utf8'));
+          const r = JSON.parse(fs.readFileSync('/tmp/lote3-apply.json', 'utf8'));
+          assert.equal(r.targets, 769, 'objetivos lote 3');
+          assert.equal(r.changed, dry.wouldChange, 'cambiadas = previstas en dry-run');
+          assert.deepEqual(r.problems, [], 'sin problemas');
+          NODE
+
+      - name: Verificación idempotente posterior
+        run: |
+          node scripts/apply-indexation.mjs --batch directory-performance --check > /tmp/lote3-check.json
+          cat /tmp/lote3-check.json
+          node <<'NODE'
+          const fs = require('fs');
+          const assert = require('assert');
+          const r = JSON.parse(fs.readFileSync('/tmp/lote3-check.json', 'utf8'));
+          assert.equal(r.targets, 769, 'objetivos lote 3');
+          assert.equal(r.alreadyOk, 769, 'todas ya con noindex');
+          assert.equal(r.wouldChange, 0, 'segunda pasada: 0 cambios');
+          assert.equal(r.noindexBefore, 11737, 'noindex total lotes 1+2+3');
+          assert.equal(r.noindexByClassBefore.directory, 8994, 'noindex directorio (8225+769)');
+          assert.equal(r.noindexByClassBefore.derived, 2707, 'noindex derivadas (lote 1)');
+          assert.equal(r.noindexByClassBefore.unresolved, 36, 'noindex sin resolver (lote 1)');
+          assert.equal(r.protectedDirectoryWithPerformance, 769, 'directorio con Rendimiento fuera de lista blanca');
+          assert.equal(r.protectedDirectoryWithPerformanceNoindex, 769, 'lote 3 ya con noindex');
+          assert.deepEqual(r.problems, [], 'sin problemas');
+          NODE
+          {
+            echo '## Indexación lote 3'
+            echo
+            echo '```json'
+            cat /tmp/lote3-check.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Sitemap curado verificado (227 URL, sin noindex ni redirecciones)
+        run: |
+          python3 <<'PY'
+          import json, os, re
+          sm = open('sitemap.xml').read()
+          urls = re.findall(r'<loc>([^<]+)</loc>', sm)
+          assert len(urls) == 227, len(urls)
+          assert len(set(urls)) == 227, 'URL duplicadas en sitemap'
+          artist = [u for u in urls if re.search(r'/artistas/[^/]+/$', u)]
+          assert len(artist) == 194, len(artist)
+          red = set()
+          for line in open('_redirects'):
+              p = line.split()
+              if len(p) >= 2 and p[0].startswith('/'):
+                  red.add(p[0].rstrip('/'))
+          wl = {a['slug'] for a in json.load(open('data/indexable-artists.json'))['artists']}
+          assert len(wl) == 195
+          for u in urls:
+              path = u.replace('https://harmiq.app', '')
+              assert path.rstrip('/') not in red, f'URL del sitemap redirige: {u}'
+              rel = path.strip('/')
+              cand = ['index.html'] if not rel else [rel + '/index.html', rel + '.html']
+              f = next((c for c in cand if os.path.exists(c)), None)
+              assert f, f'URL del sitemap sin archivo: {u}'
+              html = open(f, encoding='utf-8', errors='ignore').read()
+              assert 'noindex' not in html, f'URL del sitemap con noindex: {u}'
+              m = re.search(r'rel="canonical"[^>]*href="([^"]+)"|href="([^"]+)"[^>]*rel="canonical"', html)
+              can = (m.group(1) or m.group(2)) if m else None
+              assert can == u, f'canonical distinta en {u}: {can}'
+          print('sitemap verificado: 227 URL, 194 de artista, sin noindex/redirecciones')
+          PY
+
+      - name: El diff es solo la meta robots en fichas de artista
+        run: |
+          git diff --name-only > /tmp/lote3-changed.txt
+          wc -l /tmp/lote3-changed.txt
+          python3 <<'PY'
+          import json, re, subprocess
+          changed = open('/tmp/lote3-changed.txt').read().splitlines()
+          apply = json.load(open('/tmp/lote3-apply.json'))
+          assert len(changed) == apply['changed'], (len(changed), apply['changed'])
+          assert all(re.fullmatch(r'artistas/[^/]+/index\.html', p) for p in changed), 'ruta inesperada'
+          diff = subprocess.run(['git', 'diff', '-U0', '--', 'artistas'],
+                                capture_output=True, text=True, check=True).stdout
+          removed = [l[1:] for l in diff.splitlines() if l.startswith('-') and not l.startswith('---')]
+          added = [l[1:] for l in diff.splitlines() if l.startswith('+') and not l.startswith('+++')]
+          meta = '<meta name="robots" content="noindex,follow">'
+          assert len(removed) == len(added) == apply['changed'], (len(removed), len(added))
+          for old, new in zip(removed, added):
+              assert new.count(meta) == 1, 'exactamente una meta robots por ficha'
+              assert new.replace(meta, '', 1) == old, 'solo se inserta la meta, nada más cambia'
+          print(f"diff verificado: {len(changed)} fichas, solo inserción de meta robots")
+          PY
+
+      - name: Commit del bot y retirada del workflow one-shot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/indexation-lote3.yml
+          git add -- artistas
+          echo "archivos en el commit: $(git diff --cached --name-only | wc -l)"
+          git commit -m "SEO lote 3: noindex en 769 fichas de directorio con impresiones" \
+            -m "Aplicado por GitHub Actions (workflow one-shot, retirado en este commit) con scripts/apply-indexation.mjs --batch directory-performance. Solo quedan indexables las 195 fichas de la lista blanca; total noindex 11.737 de 11.932 fichas. Sitemap curado de 227 URL verificado."
+          git push origin HEAD:refs/heads/seo/indexacion-lote3-directorio-con-impresiones
