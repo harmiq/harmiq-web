@@ -3,7 +3,7 @@
  "criterion": "Editorial nivel 1/2, o demanda en Search Console >=20 impresiones o >=1 clic.",
  "source": "Google Search Console, informe Rendimiento sin filtrar exportado el 2026-12-29; datos reales 2026-03-19 a 2026-12-27 (15.331 impresiones / 269 clics en todo el sitio). Sin datos personales: solo slugs y métricas agregadas por URL.",
  "generated": "2026-12-29",
- "count": 194,
+ "count": 195,
  "artists": [
   {
    "slug": "abel-pintos",
@@ -244,8 +244,9 @@
   },
   {
    "slug": "avril-lavigne",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
+    "editorial-nivel-2",
     "search-console>=20-impresiones"
    ],
    "search_console": {
@@ -295,6 +296,17 @@
    ],
    "search_console": {
     "impressions": 36,
+    "clicks": 0
+   }
+  },
+  {
+   "slug": "beyonce",
+   "class": "editorial-L2",
+   "reasons": [
+    "editorial-nivel-2"
+   ],
+   "search_console": {
+    "impressions": 0,
     "clicks": 0
    }
   },
@@ -380,8 +392,9 @@
   },
   {
    "slug": "charly-garc-a",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
+    "editorial-nivel-2",
     "search-console>=20-impresiones",
     "search-console>=1-clic"
    ],
@@ -570,8 +583,9 @@
   },
   {
    "slug": "doja-cat",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
+    "editorial-nivel-2",
     "search-console>=20-impresiones"
    ],
    "search_console": {
@@ -625,8 +639,9 @@
   },
   {
    "slug": "edwin-luna-y-la-trakalosa-de-monterrey",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
+    "editorial-nivel-2",
     "search-console>=20-impresiones"
    ],
    "search_console": {
@@ -676,8 +691,9 @@
   },
   {
    "slug": "enrique-guzman",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
+    "editorial-nivel-2",
     "search-console>=20-impresiones",
     "search-console>=1-clic"
    ],
@@ -1610,8 +1626,9 @@
   },
   {
    "slug": "ozuna",
-   "class": "directory",
+   "class": "editorial-L2",
    "reasons": [
+    "editorial-nivel-2",
     "search-console>=20-impresiones",
     "search-console>=1-clic"
    ],
