@@ -131,6 +131,7 @@
   .catala-photo-credit a{color:#94a3b8;text-decoration:underline}
 </style>
 
+<style>#artistes,#tab-art{scroll-margin-top:84px}.v5-province{text-decoration:none;cursor:pointer}.v5-province:focus-visible{outline:3px solid #FF4FA3;outline-offset:-3px}</style>
 </head>
 <body>
 
@@ -144,11 +145,11 @@
 
 
 <header class="mc-hero">
-  <div class="v5-provinces" aria-hidden="true">
-    <div class="v5-province v5-bcn" data-artist="Julieta"><span>Barcelona<small>Creativitat sense límits</small></span></div>
-    <div class="v5-province v5-gir" data-artist="Txarango"><span>Girona<small>Arrels que inspiren</small></span></div>
-    <div class="v5-province v5-tar" data-artist="Els Pets"><span>Tarragona<small>Mar i cultura</small></span></div>
-    <div class="v5-province v5-lle" data-artist="The Tyets"><span>Lleida<small>Terra i talent</small></span></div>
+  <div class="v5-provinces">
+    <a class="v5-province v5-bcn" href="#artistes" data-artist="Julieta" onclick="return filtrarProvincia('Barcelona')" aria-label="Veure artistes de Barcelona"><span>Barcelona<small>Creativitat sense límits</small></span></a>
+    <a class="v5-province v5-gir" href="#artistes" data-artist="Txarango" onclick="return filtrarProvincia('Girona')" aria-label="Veure artistes de Girona"><span>Girona<small>Arrels que inspiren</small></span></a>
+    <a class="v5-province v5-tar" href="#artistes" data-artist="Els Pets" onclick="return filtrarProvincia('Tarragona')" aria-label="Veure artistes de Tarragona"><span>Tarragona<small>Mar i cultura</small></span></a>
+    <a class="v5-province v5-lle" href="#artistes" data-artist="The Tyets" onclick="return filtrarProvincia('Lleida')" aria-label="Veure artistes de Lleida"><span>Lleida<small>Terra i talent</small></span></a>
   </div>
   <div class="v5-inner">
     <div class="v5-kicker">Harmiq · Música en català</div>
@@ -165,10 +166,10 @@
 <main class="mc-container">
     <section id="provincies" class="v5-section-head"><div><h2>Quatre territoris, una mateixa veu</h2><p>Una mirada musical a Barcelona, Girona, Tarragona i Lleida.</p></div></section>
     <div class="v5-region-grid">
-      <a class="v5-region b" href="#artistes"><span class="v5-label">Barcelona</span><h3>La ciutat que crea</h3><p>Pop, urbà, indie i noves veus.</p></a>
-      <a class="v5-region g" href="#artistes"><span class="v5-label">Girona</span><h3>Arrels i caràcter</h3><p>Cançó, folk, fusió i escenaris.</p></a>
-      <a class="v5-region t" href="#artistes"><span class="v5-label">Tarragona</span><h3>Música mediterrània</h3><p>Rock, festa i tradició contemporània.</p></a>
-      <a class="v5-region l" href="#artistes"><span class="v5-label">Lleida</span><h3>Terra i futur</h3><p>Talent, cultura popular i noves propostes.</p></a>
+      <a class="v5-region b" href="#artistes" onclick="return filtrarProvincia('Barcelona')"><span class="v5-label">Barcelona</span><h3>La ciutat que crea</h3><p>Pop, urbà, indie i noves veus.</p></a>
+      <a class="v5-region g" href="#artistes" onclick="return filtrarProvincia('Girona')"><span class="v5-label">Girona</span><h3>Arrels i caràcter</h3><p>Cançó, folk, fusió i escenaris.</p></a>
+      <a class="v5-region t" href="#artistes" onclick="return filtrarProvincia('Tarragona')"><span class="v5-label">Tarragona</span><h3>Música mediterrània</h3><p>Rock, festa i tradició contemporània.</p></a>
+      <a class="v5-region l" href="#artistes" onclick="return filtrarProvincia('Lleida')"><span class="v5-label">Lleida</span><h3>Terra i futur</h3><p>Talent, cultura popular i noves propostes.</p></a>
     </div>
 
     <div class="search-box">
@@ -191,7 +192,8 @@
     <!-- Artistes Generals (Tots, Pop, Urbà...) -->
     <div id="artistes"></div>
     <div id="tab-art" class="mc-section active">
-        <h2 style="font-family:'Outfit'; font-size:1.8rem; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:0.5rem; margin-bottom:1.5rem;">Artistes Destacats</h2>
+        <h2 id="ag-title" style="font-family:'Outfit'; font-size:1.8rem; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:0.5rem; margin-bottom:1.5rem;">Artistes Destacats</h2>
+        <div id="provincia-chip" style="display:none;margin:-0.8rem 0 1.2rem"></div>
         <div id="ag" class="mc-grid"></div>
     </div>
 
