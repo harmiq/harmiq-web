@@ -141,12 +141,27 @@
         .mosaic-item .type{font-size:0.7rem; color:var(--a); font-weight:800; text-transform:uppercase;}
 
         @media(max-width:859px){
-            nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,4,13,.97)}
-            .analyzer-card{padding:2rem 1.5rem;border-radius:30px;text-align:center}
-            .analyzer-card p{margin-bottom:1.5rem}
+            nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,4,13,.97);padding:.8rem 4%}
+            .logo{font-size:1.4rem}
+            .logo img{height:32px}
+            .container{padding:0 3%}
+            .analyzer-section{padding:.8rem 0}
+            .analyzer-card{padding:1.4rem 1rem;border-radius:26px;text-align:center}
+            .analyzer-card h1{font-size:clamp(1.9rem,9vw,2.6rem)}
+            .analyzer-card p{margin-bottom:1.2rem;font-size:1rem}
+            /* Con resultados, el hero no debe empujar la tarjeta fuera de pantalla */
+            .analyzer-card.has-results .hero-badge,
+            .analyzer-card.has-results h1,
+            .analyzer-card.has-results p{display:none}
+            #results{scroll-margin-top:76px}
+            #app-mount{padding:1rem .6rem}
             .hub-grid{grid-template-columns:1fr}
             .artist-mosaic{grid-template-columns:repeat(2,1fr); gap:1rem;}
             .artist-feature{padding:2rem 1.5rem;}
+            /* Apóyanos compacto y por encima de la barra del navegador */
+            .kofi-float{bottom:calc(.8rem + env(safe-area-inset-bottom))!important;right:.8rem!important;
+              padding:.45rem .8rem!important;font-size:.72rem!important;opacity:.92}
+            body{padding-bottom:4.2rem}
         }
         @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
     </style>
@@ -311,7 +326,7 @@
 <footer><ul class="footer-links"><li><a href="/">Inicio</a></li><li><a href="/sobre/">Sobre Harmiq</a></li><li><a href="/metodologia/">Metodología</a></li><li><a href="/artistas/">Artistas</a></li><li><a href="/tipos-de-voz/">Tipos de voz</a></li><li><a href="/contacto/">Contacto y correcciones</a></li><li><a href="/politica-privacidad/">Privacidad</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/terminos/">Términos</a></li></ul><p style="color:var(--m);font-size:.85rem;max-width:900px;margin:0 auto 1rem">Algunos enlaces de recursos y equipamiento son de afiliación: si compras a través de ellos, Harmiq puede recibir una comisión sin coste adicional para ti. Las clasificaciones vocales son orientativas y no sustituyen una evaluación profesional.</p><p style="color:var(--m);font-size:.8rem">© 2026 Harmiq · Equipo editorial de Harmiq · Revisado el 29 de diciembre de 2026</p></footer>
 
 <!-- Ko-Fi Floating Button (discreet) -->
-<a href="https://ko-fi.com/harmiq" target="_blank" rel="noopener"
+<a class="kofi-float" href="https://ko-fi.com/harmiq" target="_blank" rel="noopener"
    style="position:fixed;bottom:1.2rem;right:1.2rem;z-index:9999;background:linear-gradient(135deg,#FF5E5B,#FF9F1C);color:#fff;border-radius:50px;padding:0.5rem 1rem;font-weight:800;font-size:0.78rem;box-shadow:0 6px 20px rgba(255,94,91,0.35);display:flex;align-items:center;gap:0.4rem;transition:transform 0.2s,box-shadow 0.2s;text-decoration:none"
    onmouseover="this.style.transform='scale(1.08)';this.style.boxShadow='0 8px 25px rgba(255,94,91,0.5)'"
    onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 6px 20px rgba(255,94,91,0.35)'"
