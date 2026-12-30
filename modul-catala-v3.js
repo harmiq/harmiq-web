@@ -126,7 +126,7 @@ function buildCards(container, list) {
         <div class="art-av" id="av-${a.id}" style="background:${av(a.nom)};width:64px;height:64px;">${ai(a.nom)}</div>
       </div>
       ${emb}
-      <div class="art-nom" style="font-weight:800;margin:.5rem 0 .2rem">${ex(a.nom)}</div>
+      <div class="art-nom" style="font-weight:800;margin-top:.5rem;margin-bottom:.2rem">${ex(a.nom)}</div>
       <div class="art-gen" style="font-size:.75rem;color:#9CA3AF">📍 ${ex(a.provincia)} · ${ex(a.genere)}</div>
       <div class="art-bio" style="font-size:.8rem;margin-top:.5rem;color:#D1D5DB">${ex((a.bio || '').substring(0, 110))}...</div>
     </div>`;
