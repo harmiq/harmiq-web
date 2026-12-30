@@ -84,6 +84,37 @@ function songRowHTML(artist, title, color) {
   </div>`;
 }
 
+
+// ── 3 canciones para probar con tu voz ─────────────────────────────────────
+// Promesa principal de Harmiq: artista parecido + canciones que puedes cantar.
+// Los datos traen títulos (y popularidad en la mayoría), pero NO tesitura por
+// canción: no afirmamos cercanía nota a nota. Si todas traen popularidad se
+// ordenan por ella; si no, se respeta el orden curado de la base de datos.
+function topSongsFor(match, n = 3) {
+  const raw = (match?.reference_songs || [])
+    .map(rs => (typeof rs === "string" ? { title: rs } : rs))
+    .filter(rs => rs && rs.title);
+  const seen = new Set(), uniq = [];
+  for (const rs of raw) {
+    const k = String(rs.title).trim().toLowerCase();
+    if (!k || seen.has(k)) continue;
+    seen.add(k); uniq.push(rs);
+  }
+  const ordered = uniq.every(rs => typeof rs.popularity === "number")
+    ? [...uniq].sort((a, b) => b.popularity - a.popularity)
+    : uniq;
+  return ordered.slice(0, n).map(rs => rs.title);
+}
+// Primer match con canciones (normalmente el top 1); si el top 1 no tiene,
+// se usan las del siguiente artista parecido en vez de dejar el hueco vacío.
+function songsPick(matches) {
+  for (const m of (matches || [])) {
+    const songs = topSongsFor(m, 3);
+    if (songs.length) return { artist: m.name, songs };
+  }
+  return null;
+}
+
 // --- SHARED UI COMPONENTS ---
 function getPremiumHeaderHTML() {
     return `
@@ -2141,14 +2172,15 @@ async function renderResults(data) {
            <button onclick="_share('card')" style="padding:.8rem 1.5rem; border-radius:30px; background:#FF9F1C; color:#fff; border:none; font-weight:800; cursor:pointer; box-shadow:0 0 15px rgba(255,159,28,0.4)">📸 Compartir Viral</button>
            <button onclick="_resetApp()" style="padding:.8rem 1.5rem; border-radius:30px; background:rgba(255,255,255,0.1); color:#fff; border:1px solid rgba(255,255,255,0.2); font-weight:800; cursor:pointer">🔄 Reintentar</button>
         </div>
-        ${(top1.reference_songs && top1.reference_songs.length) ? `
+        ${(() => { const pick = songsPick(matches); return pick ? `
         <div style="margin-top:1.6rem;text-align:left">
-          <div style="font-weight:800;color:#fff;margin-bottom:.6rem">🎧 Canciones de referencia de ${escHtml(top1.name)}</div>
+          <div style="font-weight:800;color:#fff;margin-bottom:.3rem">🎤 ${pick.songs.length} canciones para probar con tu voz</div>
+          <p style="color:rgba(255,255,255,.65);font-size:.8rem;margin:0 0 .6rem">De ${escHtml(pick.artist)}, el artista más parecido a tu tesitura orientativa de ${escHtml(vtName)}. Empieza por estas en el karaoke.</p>
           <div style="display:flex;flex-direction:column;gap:.5rem">
-            ${top1.reference_songs.slice(0,3).map(rs => songRowHTML(top1.name, rs.title || rs, color)).join("")}
+            ${pick.songs.map(t => songRowHTML(pick.artist, t, color)).join("")}
           </div>
-          <p style="color:rgba(255,255,255,.55);font-size:.72rem;margin-top:.5rem">Preview de 30 s al pulsar; tema completo en Spotify.</p>
-        </div>` : ""}
+          <p style="color:rgba(255,255,255,.55);font-size:.72rem;margin-top:.5rem">Orientativo: cada canción puede pedir notas fuera de tu zona cómoda; si hace falta, ajusta el tono en el karaoke. Preview de 30 s al pulsar; tema completo en Spotify.</p>
+        </div>` : ""; })()}
       </div>
     `;
 
@@ -2797,6 +2829,18 @@ async function exportToPDF() {
     x.fillText(pct + "%", 1080, y);
     y += 58;
   });
+  const _pick = songsPick(matches);
+  if (_pick) {
+    y += 30;
+    x.fillStyle = "#14102a"; x.font = "800 40px Outfit, sans-serif";
+    x.fillText(_pick.songs.length + " canciones para probar con tu voz", 90, y); y += 54;
+    x.fillStyle = "#33304d"; x.font = "400 32px Outfit, sans-serif";
+    y = _wrapText(x, "De " + _pick.artist + ", el artista más parecido a tu tesitura orientativa. Orientativo: ajusta el tono en el karaoke si una canción pide notas fuera de tu zona cómoda.", 90, y, 1060, 44); y += 16;
+    _pick.songs.forEach((t, i) => {
+      x.fillStyle = "#14102a"; x.font = "700 34px Outfit, sans-serif";
+      x.fillText((i + 1) + ". " + t + " — " + _pick.artist, 90, y); y += 52;
+    });
+  }
   y += 30;
   x.fillStyle = "#14102a"; x.font = "800 40px Outfit, sans-serif";
   x.fillText("Métricas del análisis", 90, y); y += 58;
