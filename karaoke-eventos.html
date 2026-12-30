@@ -265,8 +265,8 @@ function renderKaraokeVideos() {
     grid.innerHTML = videos.map(v => {
         const thumbId = v.thumbId || v.id;
         const embedSrc = v.list
-            ? `https://www.youtube-nocookie.com/embed/videoseries?list=${v.list}&autoplay=1&rel=0`
-            : `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0`;
+            ? `https://www.youtube-nocookie.com/embed/videoseries?list=${v.list}&autoplay=1&playsinline=1&rel=0&origin=${encodeURIComponent(location.origin)}`
+            : `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&playsinline=1&rel=0&origin=${encodeURIComponent(location.origin)}`;
         const ytHref = v.list
             ? `https://www.youtube.com/playlist?list=${v.list}`
             : `https://www.youtube.com/watch?v=${v.id}`;
@@ -306,7 +306,8 @@ function renderKaraokeVideos() {
             const iframe = document.createElement('iframe');
             iframe.src = el.dataset.embedSrc;
             iframe.title = 'Karaoke (YouTube)';
-            iframe.setAttribute('allow', 'autoplay; encrypted-media; fullscreen');
+            iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+            iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
             iframe.allowFullscreen = true;
             iframe.style.cssText = 'position:absolute;top:0;left:0;width:100%;height:100%;border:none';
             el.replaceChildren(iframe);

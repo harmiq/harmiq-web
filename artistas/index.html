@@ -59,7 +59,12 @@
         
         #resultCount{text-align:center; margin-bottom:2rem; font-weight:700; color:var(--p); font-size:1.2rem;}
         footer{padding:5rem 2rem; text-align:center; border-top:1px solid rgba(255,255,255,0.05); color:var(--m);}
-        @media(max-width:600px){.artist-grid{grid-template-columns:repeat(2,1fr); gap:1rem;}}
+        .play-preview{margin-top:.6rem;background:rgba(29,185,84,.14);color:#1DB954;border:1px solid rgba(29,185,84,.4);
+          border-radius:20px;padding:.35rem .9rem;font-weight:800;font-size:.78rem;cursor:pointer}
+        @media(max-width:600px){.artist-grid{grid-template-columns:repeat(2,1fr); gap:1rem;}
+          .stats-bar{gap:1.2rem;padding:1.2rem;flex-wrap:wrap}
+          .container{padding:2rem 4%}
+          nav{padding:.8rem 4%}}
     </style>
 </head>
 <body>
@@ -147,6 +152,7 @@
             +'</div>'
             +'<div class="artist-info"><h3>'+escHtml(a.n)+'</h3>'
             +'<div class="artist-voice" style="color:var(--m);font-size:.8rem">'+escHtml(a.v||'')+'</div>'
+            +'<button type="button" class="play-preview" data-artist="'+escHtml(a.n)+'" onclick="playArtistPreview(event,this)">▶ Escuchar preview</button>'
             +'</div></a>';
     }
 
@@ -224,6 +230,27 @@
         document.querySelectorAll('img.artist-img:not([data-loaded])').forEach(function(img){ obs.observe(img); });
     }
 
+    var _dirAudio=null,_dirBtn=null;
+    function playArtistPreview(ev,btn){
+        ev.preventDefault(); ev.stopPropagation();
+        if(_dirAudio && _dirBtn===btn && !_dirAudio.paused){_dirAudio.pause();btn.textContent='▶ Escuchar preview';return;}
+        if(_dirAudio){_dirAudio.pause(); if(_dirBtn)_dirBtn.textContent='▶ Escuchar preview';}
+        btn.textContent='⏳ Buscando…';
+        // Preview oficial de 30 s (iTunes) tras clic; Spotify no da previews
+        // sin credenciales ni reproducción completa sin Premium.
+        fetch('https://itunes.apple.com/search?term='+encodeURIComponent(btn.dataset.artist)+'&entity=song&limit=25')
+          .then(function(r){return r.json();})
+          .then(function(d){
+            var norm=function(x){return (x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');};
+            var na=norm(btn.dataset.artist);
+            var hit=(d.results||[]).filter(function(x){return x.previewUrl && norm(x.artistName).indexOf(na)>=0;})[0];
+            if(!hit){btn.textContent='Sin preview';return;}
+            _dirAudio=new Audio(hit.previewUrl); _dirBtn=btn;
+            _dirAudio.onended=function(){btn.textContent='▶ Escuchar preview';};
+            _dirAudio.play(); btn.textContent='⏸ Pausar';
+          })
+          .catch(function(){btn.textContent='Sin preview';});
+    }
     function toggleAnecdote(btn){
         var el = btn.nextElementSibling;
         var open = el.style.display !== 'none';

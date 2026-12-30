@@ -126,7 +126,7 @@ function buildCards(container, list) {
         <div class="art-av" id="av-${a.id}" style="background:${av(a.nom)};width:64px;height:64px;">${ai(a.nom)}</div>
       </div>
       ${emb}
-      <div class="art-nom" style="font-weight:800;margin:.5rem 0 .2rem">${ex(a.nom)}</div>
+      <div class="art-nom" style="font-weight:800;margin-top:.5rem;margin-bottom:.2rem">${ex(a.nom)}</div>
       <div class="art-gen" style="font-size:.75rem;color:#9CA3AF">📍 ${ex(a.provincia)} · ${ex(a.genere)}</div>
       <div class="art-bio" style="font-size:.8rem;margin-top:.5rem;color:#D1D5DB">${ex((a.bio || '').substring(0, 110))}...</div>
     </div>`;
@@ -167,6 +167,7 @@ function rt() {
 
 /* ——— Filter (Tabs + Search) ——— */
 var currentFilter = 'tots';
+var currentProvincia = '';
 
 function filtrar(cat, clickedEl) {
   // Handle click on tab buttons
@@ -180,6 +181,9 @@ function filtrar(cat, clickedEl) {
   var q = (document.getElementById("mc-search") ? document.getElementById("mc-search").value : "").toLowerCase().trim();
 
   var all = MC_DATA.artistes;
+  if (currentProvincia) {
+    all = all.filter(function (a) { return (a.provincia || '') === currentProvincia; });
+  }
 
   // Apply genre filter
   var genreFiltered = all;
@@ -206,6 +210,35 @@ function filtrar(cat, clickedEl) {
 
   buildCards(document.getElementById("ag"), established);
   buildCards(document.getElementById("eg"), emergent);
+  var title = document.getElementById("ag-title");
+  var chip = document.getElementById("provincia-chip");
+  if (title) {
+    title.textContent = currentProvincia
+      ? "Artistes de " + currentProvincia + " (" + results.length + ")"
+      : "Artistes Destacats";
+  }
+  if (chip) {
+    if (currentProvincia) {
+      chip.style.display = "block";
+      chip.innerHTML = "<button type='button' onclick='return filtrarProvincia(\"\")' style='background:rgba(255,79,163,.12);color:#FF4FA3;border:1px solid rgba(255,79,163,.35);padding:.45rem 1rem;border-radius:999px;font-weight:800;cursor:pointer'>✕ Veure tots els artistes</button>";
+    } else {
+      chip.style.display = "none";
+      chip.innerHTML = "";
+    }
+  }
+}
+
+/* ——— Filter per província (hero + targetes de territori) ——— */
+function filtrarProvincia(prov) {
+  currentProvincia = prov || '';
+  currentFilter = 'tots';
+  document.querySelectorAll('.tabs .tab').forEach(function (t, i) {
+    t.classList.toggle('active', i === 0);
+  });
+  filtrar();
+  var target = document.getElementById("tab-art") || document.getElementById("artistes");
+  if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+  return false;
 }
 
 /* ——— Modal: Cançó ——— */

@@ -40,6 +40,50 @@ function escHtml(str) {
     .replace(/'/g, '&#x27;');
 }
 
+// ── Ficha de artista: mismo slug con el que se generaron las fichas /artistas/* ──
+function artistSlug(name) {
+  return String(name || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+}
+function artistFichaUrl(name) { return "/artistas/" + artistSlug(name) + "/"; }
+
+// ── Preview de canción (30 s) tras clic del usuario ──────────────────────────
+// Spotify no permite reproducir temas completos en una web sin cuenta Premium
+// ni expone previews sin credenciales; el backend HF solo sirve fotos de
+// artista (/artist-image). Usamos la preview oficial de iTunes (sin coste,
+// ya usada para fotos) y dejamos el enlace a Spotify para el tema completo.
+let _previewAudio = null, _previewBtn = null;
+async function playSongPreview(btn) {
+  const artist = btn.dataset.artist || "", title = btn.dataset.title || "";
+  if (_previewAudio && _previewBtn === btn && !_previewAudio.paused) {
+    _previewAudio.pause(); btn.textContent = "▶ Preview"; return;
+  }
+  if (_previewAudio) { _previewAudio.pause(); if (_previewBtn) _previewBtn.textContent = "▶ Preview"; }
+  btn.textContent = "⏳ Buscando…";
+  try {
+    const q = encodeURIComponent((artist + " " + title).trim());
+    const r = await fetch(`https://itunes.apple.com/search?term=${q}&entity=song&limit=25`);
+    const d = await r.json();
+    const norm = x => (x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").trim();
+    const na = norm(artist), nt = norm(title);
+    const hit = (d.results || []).find(x => x.previewUrl && na && norm(x.artistName).includes(na))
+             || (d.results || []).find(x => x.previewUrl && !na && norm(x.trackName) === nt);
+    if (!hit) { btn.textContent = "Sin preview"; return; }
+    _previewAudio = new Audio(hit.previewUrl);
+    _previewBtn = btn;
+    _previewAudio.onended = () => { btn.textContent = "▶ Preview"; };
+    await _previewAudio.play();
+    btn.textContent = "⏸ Pausar";
+  } catch (_) { btn.textContent = "Sin preview"; }
+}
+function songRowHTML(artist, title, color) {
+  const sp = `https://open.spotify.com/search/${encodeURIComponent(artist + " " + title)}`;
+  return `<div style="display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:.55rem .8rem;text-align:left">
+    <span style="flex:1;min-width:0;font-weight:700;color:#fff;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">🎵 ${escHtml(title)}</span>
+    <button type="button" data-artist="${escHtml(artist)}" data-title="${escHtml(title)}" onclick="playSongPreview(this)" style="background:${color};color:#fff;border:none;border-radius:20px;padding:.35rem .8rem;font-weight:800;font-size:.75rem;cursor:pointer;white-space:nowrap">▶ Preview</button>
+    <a href="${sp}" target="_blank" rel="noopener" style="background:rgba(29,185,84,.14);color:#1DB954;border:1px solid rgba(29,185,84,.35);border-radius:20px;padding:.35rem .8rem;font-weight:800;font-size:.75rem;text-decoration:none;white-space:nowrap">Spotify</a>
+  </div>`;
+}
+
 // --- SHARED UI COMPONENTS ---
 function getPremiumHeaderHTML() {
     return `
@@ -2084,18 +2128,27 @@ async function renderResults(data) {
     const storyCardHTML = `
       <div id="_premium_story_card" style="background: linear-gradient(170deg,#0f0820 0%,#1a0a35 35%,#0a1228 70%); border-radius: 40px; padding: 3rem 2rem; color: #fff; margin-bottom: 3rem; border: 1px solid rgba(255,255,255,.15); position: relative; overflow: hidden; box-shadow: 0 40px 120px rgba(0,0,0,0.8), 0 0 50px ${color}44; text-align:center;">
         <div style="font-family:'Outfit',sans-serif; text-transform:uppercase; letter-spacing:3px; font-size:0.72rem; color:${color}; font-weight:800; margin-bottom:0.6rem">Tu voz se parece a</div>
-        <a href="/artistas/${top1.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}/" style="text-decoration:none">
+        <a href="${artistFichaUrl(top1.name)}" style="text-decoration:none;display:block" aria-label="Ver ficha de ${escHtml(top1.name)}">
           <h2 style="font-family:'Baloo 2',sans-serif; font-size:clamp(2.4rem,9vw,4rem); font-weight:900; margin:0 0 1rem; color:#fff">${escHtml(top1.name)}</h2>
+          <div style="width:130px; height:130px; margin:0 auto 1.2rem; border-radius:50%; overflow:hidden; border:4px solid ${color}">
+            <img src="${escHtml(top1Img)}" alt="${escHtml(top1.name)}" style="width:100%; height:100%; object-fit:cover" onerror="_imgFallback(this,'${escHtml(top1.name)}')">
+          </div>
+          <span style="display:inline-block;margin-bottom:1rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:20px;padding:.4rem 1rem;font-weight:800;font-size:.85rem">Ver ficha de ${escHtml(top1.name)} →</span>
         </a>
-        <div style="width:130px; height:130px; margin:0 auto 1.2rem; border-radius:50%; overflow:hidden; border:4px solid ${color}">
-          <img src="${escHtml(top1Img)}" style="width:100%; height:100%; object-fit:cover" onerror="_imgFallback(this,'${escHtml(top1.name)}')">
-        </div>
         <div style="font-size:3.5rem; font-weight:900; color:#fff">${displayScore(top1.score)}%</div>
         <div style="display:flex; justify-content:center; gap:1rem; margin-top:1.5rem; flex-wrap:wrap">
            <button onclick="exportToPDF()" style="padding:.8rem 1.5rem; border-radius:30px; background:${color}; color:#fff; border:none; font-weight:800; cursor:pointer">📄 Informe PDF Pro</button>
            <button onclick="_share('card')" style="padding:.8rem 1.5rem; border-radius:30px; background:#FF9F1C; color:#fff; border:none; font-weight:800; cursor:pointer; box-shadow:0 0 15px rgba(255,159,28,0.4)">📸 Compartir Viral</button>
            <button onclick="_resetApp()" style="padding:.8rem 1.5rem; border-radius:30px; background:rgba(255,255,255,0.1); color:#fff; border:1px solid rgba(255,255,255,0.2); font-weight:800; cursor:pointer">🔄 Reintentar</button>
         </div>
+        ${(top1.reference_songs && top1.reference_songs.length) ? `
+        <div style="margin-top:1.6rem;text-align:left">
+          <div style="font-weight:800;color:#fff;margin-bottom:.6rem">🎧 Canciones de referencia de ${escHtml(top1.name)}</div>
+          <div style="display:flex;flex-direction:column;gap:.5rem">
+            ${top1.reference_songs.slice(0,3).map(rs => songRowHTML(top1.name, rs.title || rs, color)).join("")}
+          </div>
+          <p style="color:rgba(255,255,255,.55);font-size:.72rem;margin-top:.5rem">Preview de 30 s al pulsar; tema completo en Spotify.</p>
+        </div>` : ""}
       </div>
     `;
 
@@ -2147,15 +2200,15 @@ async function renderResults(data) {
         const pct = displayScore(m.score);
         const img = imgCache[m.name] || getInitialsAvatar(m.name);
         return `
-        <div style="background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:20px; overflow:hidden">
+        <a href="${artistFichaUrl(m.name)}" style="display:block;text-decoration:none;background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:20px; overflow:hidden" aria-label="Ver ficha de ${escHtml(m.name)}">
           <div style="position:relative; padding-top:100%">
-            <img src="${escHtml(img)}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover" onerror="_imgFallback(this,'${escHtml(m.name)}')">
+            <img src="${escHtml(img)}" alt="${escHtml(m.name)}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover" onerror="_imgFallback(this,'${escHtml(m.name)}')">
           </div>
           <div style="padding:.75rem">
             <div style="font-weight:800; color:#fff">${escHtml(m.name)}</div>
-            <div style="color:${color}; font-size:.8rem">${pct}% similitud</div>
+            <div style="color:${color}; font-size:.8rem">${pct}% similitud · Ver ficha →</div>
           </div>
-        </div>`;
+        </a>`;
       }).join("") + `</div>`;
 
     resEl.innerHTML = `
@@ -2571,6 +2624,12 @@ function showViralCard() {
         <p style="text-align:center;font-size:.75rem;color:#6B7280;margin-bottom:10px;font-weight:600">
           📲 Comparte tu resultado
         </p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-bottom:.45rem">
+          <button onclick="_downloadViralCard(true)"
+            style="background:linear-gradient(135deg,#7C4DFF,#FF4FA3);color:#fff;border:none;padding:.7rem .5rem;border-radius:12px;font-weight:800;font-size:.85rem;cursor:pointer">📲 Compartir imagen</button>
+          <button onclick="_downloadViralCard(false)"
+            style="background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);padding:.7rem .5rem;border-radius:12px;font-weight:800;font-size:.85rem;cursor:pointer">⬇️ Descargar imagen</button>
+        </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.45rem">
           <button onclick="_shareCard('wa')"
             style="background:#25D366;color:#fff;border:none;padding:.6rem .5rem;border-radius:12px;
@@ -2618,7 +2677,7 @@ function showViralCard() {
           </button>
         </div>
         <p style="text-align:center;font-size:.68rem;color:#4B5563;margin-top:8px">
-          💡 Haz captura de pantalla para compartir la tarjeta como imagen
+          💡 Descarga la tarjeta como imagen o compártela directamente
         </p>
       </div>
     </div>`;
@@ -2654,109 +2713,160 @@ function _shareCard(p) {
 }
 
 /**
- * exportToPDF()
- * Genera un reporte profesional en PDF con los resultados del análisis.
- * Utiliza la librería jsPDF cargada vía CDN.
+ * Informe PDF y tarjeta viral generados en cliente con canvas.
+ * Antes dependían de jsPDF vía CDN, que nunca se cargaba (y la CSP no lo
+ * permite): el botón quedaba en "Cargando generador de PDF..." para siempre.
+ * Ahora no hay dependencias ni coste: canvas -> JPEG -> PDF mínimo, y
+ * canvas -> PNG descargable/compartible para la tarjeta.
  */
+function _wrapText(ctx, text, x, y, maxW, lh) {
+  const words = String(text).split(/\s+/); let line = "";
+  for (const w of words) {
+    const trial = line ? line + " " + w : w;
+    if (ctx.measureText(trial).width > maxW && line) { ctx.fillText(line, x, y); y += lh; line = w; }
+    else line = trial;
+  }
+  if (line) { ctx.fillText(line, x, y); y += lh; }
+  return y;
+}
+function _canvasToPdfBlob(canvas) {
+  return new Promise(resolve => {
+    canvas.toBlob(async blob => {
+      const jpg = new Uint8Array(await blob.arrayBuffer());
+      const enc = new TextEncoder();
+      const parts = []; let offset = 0; const offsets = [];
+      const push = b => { parts.push(b); offset += b.length; };
+      const obj = (n, body) => { offsets[n] = offset; push(enc.encode(`${n} 0 obj\n`)); push(body); push(enc.encode("\nendobj\n")); };
+      push(enc.encode("%PDF-1.4\n"));
+      obj(1, enc.encode("<< /Type /Catalog /Pages 2 0 R >>"));
+      obj(2, enc.encode("<< /Type /Pages /Kids [3 0 R] /Count 1 >>"));
+      obj(3, enc.encode("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>"));
+      offsets[4] = offset;
+      push(enc.encode(`4 0 obj\n<< /Type /XObject /Subtype /Image /Width ${canvas.width} /Height ${canvas.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpg.length} >>\nstream\n`));
+      push(jpg); push(enc.encode("\nendstream\nendobj\n"));
+      const content = "q 595 0 0 842 0 0 cm /Im0 Do Q";
+      obj(5, enc.encode(`<< /Length ${content.length} >>\nstream\n${content}\nendstream`));
+      const xref = offset;
+      let tail = "xref\n0 6\n0000000000 65535 f \n";
+      for (let i = 1; i <= 5; i++) tail += String(offsets[i]).padStart(10, "0") + " 00000 n \n";
+      tail += `trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF`;
+      push(enc.encode(tail));
+      resolve(new Blob(parts, { type: "application/pdf" }));
+    }, "image/jpeg", 0.92);
+  });
+}
+function _downloadBlob(blob, filename) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
 async function exportToPDF() {
   if (!lastResult) return;
-  const { jspdf } = window;
-  if (!jspdf) {
-    showStatus("⚠️ Cargando generador de PDF...", "ok");
-    return;
-  }
-
-  const {vt, conf, matches, feat} = lastResult;
-  const doc = new jspdf.jsPDF();
+  const { vt, conf, matches, feat } = lastResult;
   const vtName = trV("_vt_names", vt);
-  const date = new Date().toLocaleDateString();
-
-  // --- Header ---
-  doc.setFillColor(15, 12, 31);
-  doc.rect(0, 0, 210, 40, "F");
-  doc.setTextColor(255, 255, 255);
-  doc.setFontSize(24);
-  doc.text("HARMIQ VOCAL REPORT", 20, 25);
-  doc.setFontSize(10);
-  doc.text(`Generado el: ${date} | v${APP_VERSION}`, 140, 25);
-
-  // --- Perfil Vocal ---
-  doc.setTextColor(15, 12, 31);
-  doc.setFontSize(18);
-  doc.text("Resumen de Perfil Vocal", 20, 55);
-  
-  doc.setFontSize(12);
-  doc.text(`Tipo de voz detectado: ${vtName.toUpperCase()}`, 20, 65);
-  doc.text("Clasificación orientativa; no es una evaluación vocal profesional.", 20, 72);
-
-  // --- Datos Técnicos ---
-  doc.setFillColor(243, 244, 246);
-  doc.rect(20, 80, 170, 45, "F");
-  doc.setTextColor(55, 65, 81);
-  doc.setFontSize(11);
-  doc.text("Métricas Técnicas Analizadas:", 25, 88);
-  doc.setFontSize(10);
-  doc.text(`• Frecuencia Fundamental (Pitch Mean): ${Math.round(feat.pitchMean)} Hz`, 30, 95);
-  doc.text(`• Rango Dinámico Detectado: ${Math.round(feat.pitchRange)} Hz`, 30, 102);
-  doc.text(`• Centroide Espectral (Brillo): ${Math.round(feat.centroid)} Hz`, 30, 109);
-  doc.text(`• Estabilidad Vocal (Std Dev): ${feat.pitchStd.toFixed(2)}`, 30, 116);
-
-  // --- Espectrograma Vocal (Visualización de MFCCs) ---
-  doc.setTextColor(15, 12, 31);
-  doc.setFontSize(14);
-  doc.text("Espectrograma y Análisis MFCC", 20, 135);
-  doc.setFillColor(243, 244, 246);
-  doc.rect(20, 140, 170, 35, "F");
-  
-  let barX = 25;
-  const mfccData = lastResult.vec ? lastResult.vec.slice(0, 24) : new Array(24).fill(0.5);
-  mfccData.forEach((val, i) => {
-    const h = Math.max(2, val * 25);
-    // Gradient effect color
-    doc.setFillColor(124, 77, 255);
-    if(i%2===0) doc.setFillColor(255, 79, 163);
-    doc.rect(barX, 170 - h, 4, h, "F");
-    barX += 6.5;
+  const colorMap = {"baritone":"#7C4DFF","bass":"#1E3A5F","tenor":"#118AB2","soprano":"#FF4FA3","mezzo-soprano":"#FF9F1C","contralto":"#80B918","countertenor":"#06D6A0"};
+  const color = colorMap[vt] || "#7C4DFF";
+  const c = document.createElement("canvas"); c.width = 1240; c.height = 1754;
+  const x = c.getContext("2d");
+  x.fillStyle = "#ffffff"; x.fillRect(0, 0, 1240, 1754);
+  const grad = x.createLinearGradient(0, 0, 1240, 300);
+  grad.addColorStop(0, "#0f0820"); grad.addColorStop(1, "#1a0a35");
+  x.fillStyle = grad; x.fillRect(0, 0, 1240, 300);
+  x.fillStyle = "#FF4FA3"; x.font = "900 64px Outfit, sans-serif";
+  x.fillText("Harmiq", 90, 120);
+  x.fillStyle = "#ffffff"; x.font = "800 44px Outfit, sans-serif";
+  x.fillText("Informe vocal orientativo", 90, 195);
+  x.font = "400 30px Outfit, sans-serif"; x.fillStyle = "#c9c4e8";
+  x.fillText(new Date().toLocaleDateString("es-ES") + " · harmiq.app", 90, 248);
+  let y = 400;
+  x.fillStyle = "#14102a"; x.font = "900 54px Outfit, sans-serif";
+  x.fillText("Tu tipo de voz: " + vtName, 90, y); y += 30;
+  x.fillStyle = color; x.fillRect(90, y, 220, 10); y += 70;
+  x.fillStyle = "#33304d"; x.font = "400 32px Outfit, sans-serif";
+  y = _wrapText(x, getVoiceTypeDescription(vt, conf, "es"), 90, y, 1060, 46); y += 30;
+  x.fillStyle = "#14102a"; x.font = "800 40px Outfit, sans-serif";
+  x.fillText("Artistas con resultados similares", 90, y); y += 60;
+  matches.slice(0, 5).forEach((m, i) => {
+    const pct = displayScore(m.score);
+    x.fillStyle = "#14102a"; x.font = "700 34px Outfit, sans-serif";
+    x.fillText(`${i + 1}. ${m.name}`, 90, y);
+    x.fillStyle = "#e6e3f5"; x.fillRect(760, y - 28, 300, 22);
+    x.fillStyle = color; x.fillRect(760, y - 28, 300 * Math.min(pct, 100) / 100, 22);
+    x.fillStyle = "#14102a"; x.font = "800 32px Outfit, sans-serif";
+    x.fillText(pct + "%", 1080, y);
+    y += 58;
   });
+  y += 30;
+  x.fillStyle = "#14102a"; x.font = "800 40px Outfit, sans-serif";
+  x.fillText("Métricas del análisis", 90, y); y += 58;
+  x.fillStyle = "#33304d"; x.font = "400 32px Outfit, sans-serif";
+  const rows = [
+    ["Frecuencia media estimada", Math.round(feat?.pitchMean || 0) + " Hz"],
+    ["Rango detectado", Math.round(feat?.pitchRange || 0) + " Hz"],
+    ["Brillo (centroide espectral)", Math.round(feat?.centroid || 0) + " Hz"],
+  ];
+  rows.forEach(([k, v]) => { x.fillText(k + ": " + v, 90, y); y += 50; });
+  y += 40;
+  x.font = "400 28px Outfit, sans-serif"; x.fillStyle = "#6b6785";
+  y = _wrapText(x, "Clasificación orientativa a partir de una grabación. No sustituye una evaluación vocal profesional. Descubre más en harmiq.app", 90, y, 1060, 42);
+  const blob = await _canvasToPdfBlob(c);
+  _downloadBlob(blob, `Harmiq-informe-${vt}.pdf`);
+  showStatus("✅ Informe PDF descargado");
+  setTimeout(() => showStatus(""), 3000);
+}
 
-  // --- Comparativa de Artistas ---
-  doc.setTextColor(15, 12, 31);
-  doc.setFontSize(16);
-  doc.text("Afinidad Vocal Artística", 20, 190);
-  
-  doc.setFontSize(10);
-  let y = 198;
-  matches.slice(0, 4).forEach((m, i) => {
-    const score = displayScore(m.score);
-    doc.setFont("helvetica", "bold");
-    doc.text(`${i + 1}. ${m.name}`, 25, y);
-    doc.setFont("helvetica", "normal");
-    doc.text(`Similitud: ${score}% | Tipo: ${trV("_vt_names", m.voice_type)}`, 85, y);
-    
-    // Barra de progreso visual
-    doc.setFillColor(229, 231, 235);
-    doc.rect(145, y - 3, 40, 4, "F");
-    doc.setFillColor(124, 77, 255);
-    doc.rect(145, y - 3, 40 * (score/100), 4, "F");
-    y += 8;
+async function _viralCardBlob() {
+  const { vt, matches } = lastResult;
+  const vtName = trV("_vt_names", vt);
+  const colorMap = {"baritone":"#7C4DFF","bass":"#3d6db5","tenor":"#118AB2","soprano":"#FF4FA3","mezzo-soprano":"#FF9F1C","contralto":"#80B918","countertenor":"#06D6A0"};
+  const color = colorMap[vt] || "#7C4DFF";
+  const c = document.createElement("canvas"); c.width = 1080; c.height = 1920;
+  const x = c.getContext("2d");
+  const grad = x.createLinearGradient(0, 0, 0, 1920);
+  grad.addColorStop(0, "#130F2A"); grad.addColorStop(0.55, "#1a0a35"); grad.addColorStop(1, "#05040d");
+  x.fillStyle = grad; x.fillRect(0, 0, 1080, 1920);
+  const glow = x.createRadialGradient(540, 620, 60, 540, 620, 620);
+  glow.addColorStop(0, color + "55"); glow.addColorStop(1, "transparent");
+  x.fillStyle = glow; x.fillRect(0, 0, 1080, 1400);
+  x.textAlign = "center";
+  x.fillStyle = "#FF4FA3"; x.font = "900 72px Outfit, sans-serif";
+  x.fillText("Harmiq", 540, 170);
+  x.fillStyle = "#c9c4e8"; x.font = "700 34px Outfit, sans-serif";
+  x.fillText("¿A QUÉ CANTANTE TE PARECES?", 540, 250);
+  x.fillStyle = "#ffffff"; x.font = "400 40px Outfit, sans-serif";
+  x.fillText("Tu tipo de voz", 540, 430);
+  x.fillStyle = color; x.font = "900 130px Outfit, sans-serif";
+  x.fillText(vtName, 540, 570);
+  x.fillStyle = "#c9c4e8"; x.font = "400 34px Outfit, sans-serif";
+  x.fillText("estimación orientativa", 540, 640);
+  let y = 800;
+  matches.slice(0, 3).forEach((m, i) => {
+    x.fillStyle = i === 0 ? "rgba(255,255,255,.14)" : "rgba(255,255,255,.06)";
+    x.beginPath(); x.roundRect(90, y - 78, 900, 150, 36); x.fill();
+    x.textAlign = "left"; x.fillStyle = "#ffffff";
+    x.font = (i === 0 ? "900 58px" : "800 48px") + " Outfit, sans-serif";
+    x.fillText(`${["🥇","🥈","🥉"][i]} ${m.name}`, 140, y + 20);
+    x.textAlign = "right"; x.fillStyle = color;
+    x.fillText(displayScore(m.score) + "%", 940, y + 20);
+    x.textAlign = "center"; y += 190;
   });
-
-  // --- Recomendación ---
-  doc.setFillColor(124, 77, 255);
-  doc.rect(20, 240, 170, 35, "F");
-  doc.setTextColor(255, 255, 255);
-  doc.setFontSize(12);
-  const desc = getVoiceTypeDescription(vt, conf, "es");
-  const splitDesc = doc.splitTextToSize(desc, 160);
-  doc.text(splitDesc, 25, 250);
-
-  // --- Footer ---
-  doc.setTextColor(156, 163, 175);
-  doc.setFontSize(9);
-  doc.text("Análisis realizado mediante el motor de Inteligencia Artificial de Harmiq.app", 105, 280, null, null, "center");
-
-  doc.save(`Harmiq_Report_Profile_${vt.replace(' ','_')}.pdf`);
-  showStatus("✅ Reporte descargado");
+  x.fillStyle = "#ffffff"; x.font = "800 48px Outfit, sans-serif";
+  x.fillText("¿Y tú? Descubre tu tipo de voz gratis", 540, 1560);
+  x.fillStyle = "#FF4FA3"; x.font = "900 84px Outfit, sans-serif";
+  x.fillText("harmiq.app", 540, 1680);
+  return new Promise(res => c.toBlob(res, "image/png"));
+}
+async function _downloadViralCard(share) {
+  if (!lastResult) return;
+  const blob = await _viralCardBlob();
+  const file = new File([blob], "harmiq-mi-voz.png", { type: "image/png" });
+  if (share && navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: "Mi voz en Harmiq", text: "Descubre tu tipo de voz gratis en harmiq.app" }); return; }
+    catch (_) { /* cancelado: cae a descarga */ }
+  }
+  _downloadBlob(blob, "harmiq-mi-voz.png");
+  showStatus("✅ Tarjeta descargada");
   setTimeout(() => showStatus(""), 3000);
 }
 
@@ -3138,6 +3248,9 @@ function renderVozPage(slug) {
         padding:.2rem .55rem;border-radius:20px;text-decoration:none;border:1px solid rgba(255,0,0,.2)">
         ▶ Karaoke
       </a>
+      <button type="button" data-artist="${escHtml(sTitle.split('–')[1]?.trim() || '')}" data-title="${escHtml(sTitle.split('–')[0]?.trim() || sTitle)}" onclick="playSongPreview(this)"
+        style="background:${data.color};color:#fff;border:none;font-size:.7rem;font-weight:700;
+        padding:.2rem .55rem;border-radius:20px;cursor:pointer;white-space:nowrap">▶ Preview</button>
       <a href="${sp}" target="_blank" rel="noopener"
         style="background:rgba(29,185,84,.12);color:#1DB954;font-size:.7rem;font-weight:700;
         padding:.2rem .55rem;border-radius:20px;text-decoration:none;border:1px solid rgba(29,185,84,.2)">
@@ -3909,9 +4022,14 @@ function inicializarSEO() {
       background: #0d0b21;
       flex-wrap: wrap;
       border-bottom: 2px solid rgba(255,255,255,.08);
-      position: sticky;
-      top: 0;
-      z-index: 9999;
+      position: relative;
+      z-index: 10;
+    }
+    @media (max-width: 700px) {
+      #_nav_seo { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start;
+        padding: 8px 10px; gap: 6px; scrollbar-width: none; }
+      #_nav_seo::-webkit-scrollbar { display: none; }
+      .btn-vocal { padding: 7px 12px; font-size: 11px; white-space: nowrap; }
     }
     .btn-vocal {
       padding: 9px 18px;
